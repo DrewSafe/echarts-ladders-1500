@@ -100,5 +100,5 @@
     }
   },
   "portability_change": "The release evaluator differs from the frozen source only in locating Node on PATH instead of a local absolute path.",
-  "publication_status": "release_candidate"
+  "publication_status": "published"
 }
