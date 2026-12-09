@@ -1,0 +1,135 @@
+{
+  "aggregation": {
+    "rule": "Score each prediction after gate; then mean by chart type; then mean across 12 types.",
+    "qwen_full_case_mean": 0.3386639964351692,
+    "qwen_full_type_macro_mean": 0.3386639964351692,
+    "qwen_full_type_ecf": {
+      "area": 0.6039447352634985,
+      "boxplot": 0.43721188139671485,
+      "candlestick": 0.4260655104403298,
+      "graph": 0.27581380259498106,
+      "heatmap": 0.2083265532901092,
+      "parallel": 0.04630569995572463,
+      "radar": 0.04824356125520481,
+      "sankey": 0.3956707095905844,
+      "stacked_bar": 0.4901220470259908,
+      "sunburst": 0.5779139616384871,
+      "treemap": 0.4334030923754608,
+      "waterfall": 0.12094640239494414
+    }
+  },
+  "l0_component_contract": {
+    "min_required": 2,
+    "max_required": 21,
+    "empty_count": 0
+  },
+  "per_level": {
+    "L0": {
+      "cases": 240,
+      "execution_rate": 0.6958333333333333,
+      "mean_ecf": 0.4430222786114814,
+      "mean_ecf_given_execution": 0.6366787237530271,
+      "length_errors": 5
+    },
+    "L1": {
+      "cases": 240,
+      "execution_rate": 0.7208333333333333,
+      "mean_ecf": 0.483507791048615,
+      "mean_ecf_given_execution": 0.6707622534778473,
+      "length_errors": 6
+    },
+    "L2": {
+      "cases": 240,
+      "execution_rate": 0.625,
+      "mean_ecf": 0.34118813239784723,
+      "mean_ecf_given_execution": 0.5459010118365556,
+      "length_errors": 20
+    },
+    "L3": {
+      "cases": 240,
+      "execution_rate": 0.6583333333333333,
+      "mean_ecf": 0.2944568550987675,
+      "mean_ecf_given_execution": 0.4472762355930646,
+      "length_errors": 17
+    },
+    "L4": {
+      "cases": 240,
+      "execution_rate": 0.3375,
+      "mean_ecf": 0.13114492501913474,
+      "mean_ecf_given_execution": 0.3885775556122511,
+      "length_errors": 101
+    }
+  },
+  "transitions": {
+    "L0-L1": {
+      "previously_satisfied_count": 859,
+      "retained_count": 764,
+      "retention_rate": 0.889406286379511,
+      "new_obligation_count": 456,
+      "newly_satisfied_count": 141,
+      "new_satisfaction_rate": 0.3092105263157895,
+      "definition": "Micro-averaged contract-token presence; independent of renderer gate."
+    },
+    "L1-L2": {
+      "previously_satisfied_count": 1027,
+      "retained_count": 811,
+      "retention_rate": 0.7896786757546251,
+      "new_obligation_count": 456,
+      "newly_satisfied_count": 54,
+      "new_satisfaction_rate": 0.11842105263157894,
+      "definition": "Micro-averaged contract-token presence; independent of renderer gate."
+    },
+    "L2-L3": {
+      "previously_satisfied_count": 1051,
+      "retained_count": 773,
+      "retention_rate": 0.7354900095147479,
+      "new_obligation_count": 1588,
+      "newly_satisfied_count": 626,
+      "new_satisfaction_rate": 0.39420654911838793,
+      "definition": "Micro-averaged contract-token presence; independent of renderer gate."
+    },
+    "L3-L4": {
+      "previously_satisfied_count": 1654,
+      "retained_count": 833,
+      "retention_rate": 0.5036275695284159,
+      "new_obligation_count": 1808,
+      "newly_satisfied_count": 220,
+      "new_satisfaction_rate": 0.12168141592920353,
+      "definition": "Micro-averaged contract-token presence; independent of renderer gate."
+    }
+  },
+  "retrieval_selection": {
+    "rag1": {
+      "cases": 240,
+      "mean_cosine": 0.9852008673383753,
+      "cosine_ge_0_98": 185,
+      "cosine_ge_0_999999": 185,
+      "level_match_rate": 1.0,
+      "type_match_rate": 1.0,
+      "family_overlap_count": 0
+    },
+    "rag1_pattern_disjoint": {
+      "cases": 240,
+      "mean_cosine": 0.9497046517085739,
+      "cosine_ge_0_98": 0,
+      "cosine_ge_0_999999": 0,
+      "level_match_rate": 0.525,
+      "type_match_rate": 1.0,
+      "family_overlap_count": 0
+    },
+    "type_shot1": {
+      "cases": 240,
+      "mean_cosine": 0.8389019677123374,
+      "cosine_ge_0_98": 33,
+      "cosine_ge_0_999999": 33,
+      "level_match_rate": 0.2,
+      "type_match_rate": 1.0,
+      "family_overlap_count": 0
+    }
+  },
+  "status_counts": {
+    "ok": 1036,
+    "model_error": 164
+  },
+  "analysis_boundary": "This original-run diagnostic does not incorporate the separately reported post-review controls."
+}

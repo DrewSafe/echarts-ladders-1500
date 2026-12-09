@@ -1,0 +1,8 @@
+{
+  "name": "echarts-ladders-1500-reproduction",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "echarts": "6.0.0"
+  }
+}

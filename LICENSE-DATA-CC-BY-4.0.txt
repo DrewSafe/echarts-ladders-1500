@@ -1,0 +1,5 @@
+Copyright (c) 2026 Xuanfu Zhu and Junqiu Wei.
+The data/, results/, and reports/ directories, README.md, audit.json, scenario_summary.json, and source_sha256.json are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Attribution: Xuanfu Zhu and Junqiu Wei, ECharts-Ladders-1500, ICASSP 2027 paper 14651.
+The src/ directory and verify.py and analyze.py are licensed under MIT as stated in LICENSE-CODE-MIT.txt. Apache ECharts is a separate dependency under Apache-2.0 and is not redistributed here.

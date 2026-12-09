@@ -1,0 +1,68 @@
+{
+  "design": "literal selected retrieval option pasted as the held-out prediction; no model call",
+  "cases": 240,
+  "different_tables": 240,
+  "family_overlap": 0,
+  "generated_exact_demonstration_option_matches": 0,
+  "generated_exact_target_reference_option_matches": 69,
+  "copy_means": {
+    "ExecRate": 1.0,
+    "CoreStructF1": 0.9940476190476191,
+    "DataF1": 0.3407770354391343,
+    "ComponentSat": 0.9693882658060068,
+    "ECF": 0.76807097343092,
+    "AllConstraintPass": 0.0
+  },
+  "model_means": {
+    "ExecRate": 0.9958333333333333,
+    "CoreStructF1": 0.9958333333333333,
+    "DataF1": 0.9331944444444444,
+    "ComponentSat": 0.9835088522588523,
+    "ECF": 0.9708455433455434,
+    "AllConstraintPass": 0.7625
+  },
+  "paired_model_minus_copy": {
+    "ExecRate": {
+      "mean": -0.004166666666666667,
+      "family_clustered_stratified_95ci": [
+        -0.012500000000000002,
+        0.0
+      ]
+    },
+    "CoreStructF1": {
+      "mean": 0.0017857142857142876,
+      "family_clustered_stratified_95ci": [
+        -0.007142857142857143,
+        0.008928571428571432
+      ]
+    },
+    "DataF1": {
+      "mean": 0.5924174090053103,
+      "family_clustered_stratified_95ci": [
+        0.5755832068530963,
+        0.6100058287489776
+      ]
+    },
+    "ComponentSat": {
+      "mean": 0.01412058645284549,
+      "family_clustered_stratified_95ci": [
+        -0.006040540534790122,
+        0.031152237751738168
+      ]
+    },
+    "ECF": {
+      "mean": 0.2027745699146233,
+      "family_clustered_stratified_95ci": [
+        0.19075399615861685,
+        0.2119538235709543
+      ]
+    },
+    "AllConstraintPass": {
+      "mean": 0.7625,
+      "family_clustered_stratified_95ci": [
+        0.75,
+        0.7875
+      ]
+    }
+  }
+}

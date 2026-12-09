@@ -1,0 +1,744 @@
+{
+  "status": "frozen_heldout_test",
+  "primary_qwen_full_test": {
+    "model": "Qwen3-4B-Instruct Q4_K_M",
+    "cases": 1200,
+    "independent_ladder_families": 240,
+    "primary_metric": "ECF",
+    "cluster_unit": "template_family_id",
+    "strata": "chart_type",
+    "overall": {
+      "ExecRate": 0.6075,
+      "CoreStructF1": 0.5906111111111111,
+      "DataF1": 0.38007022113812106,
+      "ComponentSat": 0.39043787358723464,
+      "ECF": 0.3386639964351692,
+      "AllConstraintPass": 0.0
+    },
+    "family_clustered_bootstrap_95ci": {
+      "ExecRate": [
+        0.58,
+        0.6358333333333334
+      ],
+      "CoreStructF1": [
+        0.5717896825396825,
+        0.6101507936507936
+      ],
+      "DataF1": [
+        0.35958487456420746,
+        0.40123877748866693
+      ],
+      "ComponentSat": [
+        0.3789970692403168,
+        0.40164387240204436
+      ],
+      "ECF": [
+        0.3211261786555874,
+        0.3565790518288389
+      ],
+      "AllConstraintPass": [
+        0.0,
+        0.0
+      ]
+    },
+    "by_ladder_level": {
+      "0": {
+        "n": 240,
+        "ExecRate": 0.6958333333333333,
+        "CoreStructF1": 0.6786309523809524,
+        "DataF1": 0.45062462026277816,
+        "ComponentSat": 0.4943049318421803,
+        "ECF": 0.4430222786114814,
+        "AllConstraintPass": 0.0
+      },
+      "1": {
+        "n": 240,
+        "ExecRate": 0.7208333333333333,
+        "CoreStructF1": 0.740436507936508,
+        "DataF1": 0.495518704107824,
+        "ComponentSat": 0.46957614755223787,
+        "ECF": 0.483507791048615,
+        "AllConstraintPass": 0.0
+      },
+      "2": {
+        "n": 240,
+        "ExecRate": 0.625,
+        "CoreStructF1": 0.642797619047619,
+        "DataF1": 0.36228280957692,
+        "ComponentSat": 0.39270461039760407,
+        "ECF": 0.34118813239784723,
+        "AllConstraintPass": 0.0
+      },
+      "3": {
+        "n": 240,
+        "ExecRate": 0.6583333333333333,
+        "CoreStructF1": 0.5504761904761906,
+        "DataF1": 0.3743323074843972,
+        "ComponentSat": 0.3871657638652762,
+        "ECF": 0.2944568550987675,
+        "AllConstraintPass": 0.0
+      },
+      "4": {
+        "n": 240,
+        "ExecRate": 0.3375,
+        "CoreStructF1": 0.3407142857142857,
+        "DataF1": 0.21759266425868595,
+        "ComponentSat": 0.20843791427887484,
+        "ECF": 0.13114492501913474,
+        "AllConstraintPass": 0.0
+      }
+    },
+    "paired_change_from_L0": {
+      "1": {
+        "ExecRate": 0.025,
+        "CoreStructF1": 0.06180555555555556,
+        "DataF1": 0.044894083845045805,
+        "ComponentSat": -0.024728784289942417,
+        "ECF": 0.04048551243713362,
+        "AllConstraintPass": 0.0
+      },
+      "2": {
+        "ExecRate": -0.07083333333333333,
+        "CoreStructF1": -0.035833333333333335,
+        "DataF1": -0.08834181068585815,
+        "ComponentSat": -0.10160032144457623,
+        "ECF": -0.10183414621363412,
+        "AllConstraintPass": 0.0
+      },
+      "3": {
+        "ExecRate": -0.0375,
+        "CoreStructF1": -0.1281547619047619,
+        "DataF1": -0.0762923127783809,
+        "ComponentSat": -0.10713916797690409,
+        "ECF": -0.14856542351271387,
+        "AllConstraintPass": 0.0
+      },
+      "4": {
+        "ExecRate": -0.35833333333333334,
+        "CoreStructF1": -0.33791666666666664,
+        "DataF1": -0.23303195600409224,
+        "ComponentSat": -0.2858670175633054,
+        "ECF": -0.31187735359234664,
+        "AllConstraintPass": 0.0
+      }
+    },
+    "mean_within_family_slope_per_level": {
+      "ExecRate": -0.07791666666666666,
+      "CoreStructF1": -0.08657936507936509,
+      "DataF1": -0.058725030863161116,
+      "ComponentSat": -0.06541444188135725,
+      "ECF": -0.08128056431345407,
+      "AllConstraintPass": 0.0
+    },
+    "slope_family_clustered_bootstrap_95ci": {
+      "ExecRate": [
+        -0.09205298013245033,
+        -0.06375838926174497
+      ],
+      "CoreStructF1": [
+        -0.09753968253968254,
+        -0.07581751581751582
+      ],
+      "DataF1": [
+        -0.06856721581290356,
+        -0.048525640964274315
+      ],
+      "ComponentSat": [
+        -0.07148916463946246,
+        -0.059535263573493806
+      ],
+      "ECF": [
+        -0.08994304872089805,
+        -0.07220941859344548
+      ],
+      "AllConstraintPass": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "fixed_replication_subset": {
+    "Qwen3-4B": {
+      "model": "Qwen3-4B-Instruct Q4_K_M",
+      "cases": 240,
+      "independent_ladder_families": 48,
+      "primary_metric": "ECF",
+      "cluster_unit": "template_family_id",
+      "strata": "chart_type",
+      "overall": {
+        "ExecRate": 0.6541666666666667,
+        "CoreStructF1": 0.616468253968254,
+        "DataF1": 0.40283870059361376,
+        "ComponentSat": 0.44022844790583193,
+        "ECF": 0.3873357930437062,
+        "AllConstraintPass": 0.0
+      },
+      "family_clustered_bootstrap_95ci": {
+        "ExecRate": [
+          0.6208333333333333,
+          0.6916666666666668
+        ],
+        "CoreStructF1": [
+          0.5851190476190476,
+          0.6462301587301588
+        ],
+        "DataF1": [
+          0.3716853074181618,
+          0.43289327094474156
+        ],
+        "ComponentSat": [
+          0.42287543959616225,
+          0.45676343554995147
+        ],
+        "ECF": [
+          0.3669436479165619,
+          0.4083382307072449
+        ],
+        "AllConstraintPass": [
+          0.0,
+          0.0
+        ]
+      },
+      "by_ladder_level": {
+        "0": {
+          "n": 48,
+          "ExecRate": 0.7291666666666666,
+          "CoreStructF1": 0.7083333333333334,
+          "DataF1": 0.49628308460545306,
+          "ComponentSat": 0.587202380952381,
+          "ECF": 0.5103655603655604,
+          "AllConstraintPass": 0.0
+        },
+        "1": {
+          "n": 48,
+          "ExecRate": 0.8125,
+          "CoreStructF1": 0.7450396825396824,
+          "DataF1": 0.5182676360017692,
+          "ComponentSat": 0.5463789682539683,
+          "ECF": 0.5667428716125826,
+          "AllConstraintPass": 0.0
+        },
+        "2": {
+          "n": 48,
+          "ExecRate": 0.6458333333333334,
+          "CoreStructF1": 0.6736111111111112,
+          "DataF1": 0.33616715088018423,
+          "ComponentSat": 0.43652672558922556,
+          "ECF": 0.38554685794507493,
+          "AllConstraintPass": 0.0
+        },
+        "3": {
+          "n": 48,
+          "ExecRate": 0.7083333333333334,
+          "CoreStructF1": 0.5125000000000001,
+          "DataF1": 0.37670017568430886,
+          "ComponentSat": 0.4067682620169075,
+          "ECF": 0.3143219519307948,
+          "AllConstraintPass": 0.0
+        },
+        "4": {
+          "n": 48,
+          "ExecRate": 0.375,
+          "CoreStructF1": 0.44285714285714284,
+          "DataF1": 0.2867754557963536,
+          "ComponentSat": 0.22426590271667732,
+          "ECF": 0.15970172336451818,
+          "AllConstraintPass": 0.0
+        }
+      },
+      "paired_change_from_L0": {
+        "1": {
+          "ExecRate": 0.08333333333333333,
+          "CoreStructF1": 0.03670634920634921,
+          "DataF1": 0.021984551396316106,
+          "ComponentSat": -0.0408234126984127,
+          "ECF": 0.056377311247022305,
+          "AllConstraintPass": 0.0
+        },
+        "2": {
+          "ExecRate": -0.08333333333333333,
+          "CoreStructF1": -0.034722222222222224,
+          "DataF1": -0.16011593372526875,
+          "ComponentSat": -0.1506756553631554,
+          "ECF": -0.12481870242048539,
+          "AllConstraintPass": 0.0
+        },
+        "3": {
+          "ExecRate": -0.020833333333333332,
+          "CoreStructF1": -0.19583333333333333,
+          "DataF1": -0.1195829089211442,
+          "ComponentSat": -0.18043411893547343,
+          "ECF": -0.19604360843476554,
+          "AllConstraintPass": 0.0
+        },
+        "4": {
+          "ExecRate": -0.3541666666666667,
+          "CoreStructF1": -0.2654761904761905,
+          "DataF1": -0.20950762880909937,
+          "ComponentSat": -0.36293647823570363,
+          "ECF": -0.35066383700104214,
+          "AllConstraintPass": 0.0
+        }
+      },
+      "mean_within_family_slope_per_level": {
+        "ExecRate": -0.08125,
+        "CoreStructF1": -0.07634920634920635,
+        "DataF1": -0.05605827179356591,
+        "ComponentSat": -0.08654836627084679,
+        "ECF": -0.09537485936838723,
+        "AllConstraintPass": 0.0
+      },
+      "slope_family_clustered_bootstrap_95ci": {
+        "ExecRate": [
+          -0.1090909090909091,
+          -0.05454545454545455
+        ],
+        "CoreStructF1": [
+          -0.10016420361247948,
+          -0.05244444444444444
+        ],
+        "DataF1": [
+          -0.0766361967984686,
+          -0.03554843638335099
+        ],
+        "ComponentSat": [
+          -0.09922938070208476,
+          -0.07446804622103771
+        ],
+        "ECF": [
+          -0.1142262937923548,
+          -0.07687998475236446
+        ],
+        "AllConstraintPass": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Llama-3.1-8B": {
+      "model": "Meta-Llama-3.1-8B-Instruct Q4_K_M",
+      "cases": 240,
+      "independent_ladder_families": 48,
+      "primary_metric": "ECF",
+      "cluster_unit": "template_family_id",
+      "strata": "chart_type",
+      "overall": {
+        "ExecRate": 0.6625,
+        "CoreStructF1": 0.7061736874236875,
+        "DataF1": 0.340183929992471,
+        "ComponentSat": 0.43113982630378295,
+        "ECF": 0.4480302212576921,
+        "AllConstraintPass": 0.008333333333333333
+      },
+      "family_clustered_bootstrap_95ci": {
+        "ExecRate": [
+          0.6083333333333333,
+          0.7125
+        ],
+        "CoreStructF1": [
+          0.6647344322344323,
+          0.7486462148962149
+        ],
+        "DataF1": [
+          0.3090546525627795,
+          0.36964670173942954
+        ],
+        "ComponentSat": [
+          0.4055694941195683,
+          0.457634505239225
+        ],
+        "ECF": [
+          0.4149649943987255,
+          0.4801259507778451
+        ],
+        "AllConstraintPass": [
+          0.0,
+          0.016666666666666666
+        ]
+      },
+      "by_ladder_level": {
+        "0": {
+          "n": 48,
+          "ExecRate": 0.6041666666666666,
+          "CoreStructF1": 0.6952380952380953,
+          "DataF1": 0.42470351419454655,
+          "ComponentSat": 0.48139880952380953,
+          "ECF": 0.45179044318876976,
+          "AllConstraintPass": 0.041666666666666664
+        },
+        "1": {
+          "n": 48,
+          "ExecRate": 0.8333333333333334,
+          "CoreStructF1": 0.8721230158730159,
+          "DataF1": 0.4053542250233427,
+          "ComponentSat": 0.4820601851851852,
+          "ECF": 0.5552624753605145,
+          "AllConstraintPass": 0.0
+        },
+        "2": {
+          "n": 48,
+          "ExecRate": 0.6666666666666666,
+          "CoreStructF1": 0.7570054945054946,
+          "DataF1": 0.3276129969531672,
+          "ComponentSat": 0.4140625,
+          "ECF": 0.4213915815937875,
+          "AllConstraintPass": 0.0
+        },
+        "3": {
+          "n": 48,
+          "ExecRate": 0.6458333333333334,
+          "CoreStructF1": 0.6576007326007326,
+          "DataF1": 0.28213780268018723,
+          "ComponentSat": 0.4196278456558062,
+          "ECF": 0.435037152372195,
+          "AllConstraintPass": 0.0
+        },
+        "4": {
+          "n": 48,
+          "ExecRate": 0.5625,
+          "CoreStructF1": 0.5489010989010988,
+          "DataF1": 0.2611111111111111,
+          "ComponentSat": 0.358549791154114,
+          "ECF": 0.37666945377319355,
+          "AllConstraintPass": 0.0
+        }
+      },
+      "paired_change_from_L0": {
+        "1": {
+          "ExecRate": 0.22916666666666666,
+          "CoreStructF1": 0.17688492063492064,
+          "DataF1": -0.019349289171203873,
+          "ComponentSat": 0.0006613756613756504,
+          "ECF": 0.10347203217174482,
+          "AllConstraintPass": -0.041666666666666664
+        },
+        "2": {
+          "ExecRate": 0.0625,
+          "CoreStructF1": 0.06176739926739927,
+          "DataF1": -0.0970905172413793,
+          "ComponentSat": -0.06733630952380955,
+          "ECF": -0.0303988615949823,
+          "AllConstraintPass": -0.041666666666666664
+        },
+        "3": {
+          "ExecRate": 0.041666666666666664,
+          "CoreStructF1": -0.03763736263736263,
+          "DataF1": -0.1425657115143593,
+          "ComponentSat": -0.06177096386800335,
+          "ECF": -0.016753290816574805,
+          "AllConstraintPass": -0.041666666666666664
+        },
+        "4": {
+          "ExecRate": -0.041666666666666664,
+          "CoreStructF1": -0.14633699633699634,
+          "DataF1": -0.16359240308343542,
+          "ComponentSat": -0.12284901836969553,
+          "ECF": -0.0751209894155762,
+          "AllConstraintPass": -0.041666666666666664
+        }
+      },
+      "mean_within_family_slope_per_level": {
+        "ExecRate": -0.027083333333333334,
+        "CoreStructF1": -0.05071962759462759,
+        "DataF1": -0.045040122851002624,
+        "ComponentSat": -0.030813037626877007,
+        "ECF": -0.0270467301819472,
+        "AllConstraintPass": -0.008333333333333333
+      },
+      "slope_family_clustered_bootstrap_95ci": {
+        "ExecRate": [
+          -0.05,
+          -0.0033333333333333327
+        ],
+        "CoreStructF1": [
+          -0.07232653061224491,
+          -0.029619047619047614
+        ],
+        "DataF1": [
+          -0.06059326745418877,
+          -0.028988695096650408
+        ],
+        "ComponentSat": [
+          -0.04616558276741966,
+          -0.015078854447219799
+        ],
+        "ECF": [
+          -0.04276873559857715,
+          -0.010879667118245562
+        ],
+        "AllConstraintPass": [
+          -0.013333333333333334,
+          0.0
+        ]
+      }
+    },
+    "Mistral-7B": {
+      "model": "Mistral-7B-Instruct-v0.3 Q4_K_M",
+      "cases": 240,
+      "independent_ladder_families": 48,
+      "primary_metric": "ECF",
+      "cluster_unit": "template_family_id",
+      "strata": "chart_type",
+      "overall": {
+        "ExecRate": 0.625,
+        "CoreStructF1": 0.8699404761904762,
+        "DataF1": 0.3920469558051938,
+        "ComponentSat": 0.5119852625949685,
+        "ECF": 0.416347075810752,
+        "AllConstraintPass": 0.004166666666666667
+      },
+      "family_clustered_bootstrap_95ci": {
+        "ExecRate": [
+          0.5916666666666667,
+          0.6583333333333333
+        ],
+        "CoreStructF1": [
+          0.8421626984126984,
+          0.8979563492063493
+        ],
+        "DataF1": [
+          0.36601345473332336,
+          0.41749708294474525
+        ],
+        "ComponentSat": [
+          0.4950503208408758,
+          0.528310095115488
+        ],
+        "ECF": [
+          0.3974935978020729,
+          0.4357801590174731
+        ],
+        "AllConstraintPass": [
+          0.0,
+          0.012499999999999999
+        ]
+      },
+      "by_ladder_level": {
+        "0": {
+          "n": 48,
+          "ExecRate": 0.5833333333333334,
+          "CoreStructF1": 0.9172619047619048,
+          "DataF1": 0.4630093878087383,
+          "ComponentSat": 0.6208333333333333,
+          "ECF": 0.3942845080979139,
+          "AllConstraintPass": 0.020833333333333332
+        },
+        "1": {
+          "n": 48,
+          "ExecRate": 0.6666666666666666,
+          "CoreStructF1": 0.9221230158730158,
+          "DataF1": 0.47753949477438623,
+          "ComponentSat": 0.4861111111111111,
+          "ECF": 0.46969565807091085,
+          "AllConstraintPass": 0.0
+        },
+        "2": {
+          "n": 48,
+          "ExecRate": 0.6666666666666666,
+          "CoreStructF1": 0.8422619047619048,
+          "DataF1": 0.3847666385810283,
+          "ComponentSat": 0.4401567760942761,
+          "ECF": 0.42652444550424207,
+          "AllConstraintPass": 0.0
+        },
+        "3": {
+          "n": 48,
+          "ExecRate": 0.6875,
+          "CoreStructF1": 0.8811507936507937,
+          "DataF1": 0.3693750451744638,
+          "ComponentSat": 0.535411008195451,
+          "ECF": 0.4778294950657822,
+          "AllConstraintPass": 0.0
+        },
+        "4": {
+          "n": 48,
+          "ExecRate": 0.5208333333333334,
+          "CoreStructF1": 0.7869047619047619,
+          "DataF1": 0.2655442126873522,
+          "ComponentSat": 0.47741408424067094,
+          "ECF": 0.3134012723149108,
+          "AllConstraintPass": 0.0
+        }
+      },
+      "paired_change_from_L0": {
+        "1": {
+          "ExecRate": 0.08333333333333333,
+          "CoreStructF1": 0.004861111111111105,
+          "DataF1": 0.01453010696564791,
+          "ComponentSat": -0.13472222222222222,
+          "ECF": 0.07541114997299694,
+          "AllConstraintPass": -0.020833333333333332
+        },
+        "2": {
+          "ExecRate": 0.08333333333333333,
+          "CoreStructF1": -0.07500000000000001,
+          "DataF1": -0.07824274922771006,
+          "ComponentSat": -0.18067655723905726,
+          "ECF": 0.03223993740632817,
+          "AllConstraintPass": -0.020833333333333332
+        },
+        "3": {
+          "ExecRate": 0.10416666666666667,
+          "CoreStructF1": -0.0361111111111111,
+          "DataF1": -0.09363434263427456,
+          "ComponentSat": -0.08542232513788241,
+          "ECF": 0.08354498696786827,
+          "AllConstraintPass": -0.020833333333333332
+        },
+        "4": {
+          "ExecRate": -0.0625,
+          "CoreStructF1": -0.13035714285714287,
+          "DataF1": -0.19746517512138617,
+          "ComponentSat": -0.14341924909266238,
+          "ECF": -0.08088323578300313,
+          "AllConstraintPass": -0.020833333333333332
+        }
+      },
+      "mean_within_family_slope_per_level": {
+        "ExecRate": -0.010416666666666666,
+        "CoreStructF1": -0.030168650793650793,
+        "DataF1": -0.05030947998426948,
+        "ComponentSat": -0.023753860110098498,
+        "ECF": -0.01536326345711349,
+        "AllConstraintPass": -0.004166666666666667
+      },
+      "slope_family_clustered_bootstrap_95ci": {
+        "ExecRate": [
+          -0.03666666666666667,
+          0.015151515151515152
+        ],
+        "CoreStructF1": [
+          -0.05104761904761904,
+          -0.00994227994227994
+        ],
+        "DataF1": [
+          -0.06451134421002219,
+          -0.036177579067352195
+        ],
+        "ComponentSat": [
+          -0.03681018796083199,
+          -0.010532723710285156
+        ],
+        "ECF": [
+          -0.03160996982733932,
+          0.0009475234969947167
+        ],
+        "AllConstraintPass": [
+          -0.006896551724137932,
+          0.0
+        ]
+      }
+    }
+  },
+  "replication_pairwise_spearman_family_difficulty": {
+    "Qwen3-4B vs Llama-3.1-8B": 0.6156769116730803,
+    "Qwen3-4B vs Mistral-7B": 0.6431208941538257,
+    "Llama-3.1-8B vs Mistral-7B": 0.67110123216386
+  },
+  "replication_mean_pairwise_spearman": 0.6432996793302553,
+  "replication_mean_transition_ecf_changes": {
+    "L0->L1": 0.07842016446392135,
+    "L1->L2": -0.11941270666696785,
+    "L2->L3": -0.002091428558110823,
+    "L3->L4": -0.12580538330538316
+  },
+  "replication_shared_steepest_transition": "L3->L4",
+  "qwen_full_by_chart_type": {
+    "area": {
+      "ExecRate": 0.79,
+      "CoreStructF1": 0.81,
+      "DataF1": 0.8005,
+      "ComponentSat": 0.4307006410793444,
+      "ECF": 0.6039447352634985,
+      "AllConstraintPass": 0.0
+    },
+    "boxplot": {
+      "ExecRate": 0.73,
+      "CoreStructF1": 0.8100000000000002,
+      "DataF1": 0.3116666666666667,
+      "ComponentSat": 0.4549302669650304,
+      "ECF": 0.43721188139671485,
+      "AllConstraintPass": 0.0
+    },
+    "candlestick": {
+      "ExecRate": 0.58,
+      "CoreStructF1": 0.8540000000000001,
+      "DataF1": 0.5302380952380953,
+      "ComponentSat": 0.4620788595072141,
+      "ECF": 0.4260655104403298,
+      "AllConstraintPass": 0.0
+    },
+    "graph": {
+      "ExecRate": 0.41,
+      "CoreStructF1": 0.6483333333333333,
+      "DataF1": 0.34696299572460565,
+      "ComponentSat": 0.3060977269344277,
+      "ECF": 0.27581380259498106,
+      "AllConstraintPass": 0.0
+    },
+    "heatmap": {
+      "ExecRate": 0.3,
+      "CoreStructF1": 0.88,
+      "DataF1": 0.5090816326530612,
+      "ComponentSat": 0.5222690842456039,
+      "ECF": 0.2083265532901092,
+      "AllConstraintPass": 0.0
+    },
+    "parallel": {
+      "ExecRate": 0.68,
+      "CoreStructF1": 0.0,
+      "DataF1": 0.0,
+      "ComponentSat": 0.18832566533514844,
+      "ECF": 0.04630569995572463,
+      "AllConstraintPass": 0.0
+    },
+    "radar": {
+      "ExecRate": 0.37,
+      "CoreStructF1": 0.045,
+      "DataF1": 0.004545454545454544,
+      "ComponentSat": 0.32940783654919137,
+      "ECF": 0.04824356125520481,
+      "AllConstraintPass": 0.0
+    },
+    "sankey": {
+      "ExecRate": 0.59,
+      "CoreStructF1": 0.72,
+      "DataF1": 0.38942240708992626,
+      "ComponentSat": 0.33191186571426506,
+      "ECF": 0.3956707095905844,
+      "AllConstraintPass": 0.0
+    },
+    "stacked_bar": {
+      "ExecRate": 0.85,
+      "CoreStructF1": 0.57,
+      "DataF1": 0.5202857142857142,
+      "ComponentSat": 0.47136748570741493,
+      "ECF": 0.4901220470259908,
+      "AllConstraintPass": 0.0
+    },
+    "sunburst": {
+      "ExecRate": 0.8,
+      "CoreStructF1": 0.92,
+      "DataF1": 0.6631666666666667,
+      "ComponentSat": 0.40094162406520056,
+      "ECF": 0.5779139616384871,
+      "AllConstraintPass": 0.0
+    },
+    "treemap": {
+      "ExecRate": 0.69,
+      "CoreStructF1": 0.68,
+      "DataF1": 0.45,
+      "ComponentSat": 0.41591687998104404,
+      "ECF": 0.4334030923754608,
+      "AllConstraintPass": 0.0
+    },
+    "waterfall": {
+      "ExecRate": 0.5,
+      "CoreStructF1": 0.15,
+      "DataF1": 0.03497302078726228,
+      "ComponentSat": 0.3713065469629307,
+      "ECF": 0.12094640239494414,
+      "AllConstraintPass": 0.0
+    }
+  }
+}

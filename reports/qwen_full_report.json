@@ -1,0 +1,157 @@
+{
+  "model": "Qwen3-4B-Instruct Q4_K_M",
+  "cases": 1200,
+  "independent_ladder_families": 240,
+  "primary_metric": "ECF",
+  "cluster_unit": "template_family_id",
+  "strata": "chart_type",
+  "overall": {
+    "ExecRate": 0.6075,
+    "CoreStructF1": 0.5906111111111111,
+    "DataF1": 0.38007022113812106,
+    "ComponentSat": 0.39043787358723464,
+    "ECF": 0.3386639964351692,
+    "AllConstraintPass": 0.0
+  },
+  "family_clustered_bootstrap_95ci": {
+    "ExecRate": [
+      0.58,
+      0.6358333333333334
+    ],
+    "CoreStructF1": [
+      0.5717896825396825,
+      0.6101507936507936
+    ],
+    "DataF1": [
+      0.35958487456420746,
+      0.40123877748866693
+    ],
+    "ComponentSat": [
+      0.3789970692403168,
+      0.40164387240204436
+    ],
+    "ECF": [
+      0.3211261786555874,
+      0.3565790518288389
+    ],
+    "AllConstraintPass": [
+      0.0,
+      0.0
+    ]
+  },
+  "by_ladder_level": {
+    "0": {
+      "n": 240,
+      "ExecRate": 0.6958333333333333,
+      "CoreStructF1": 0.6786309523809524,
+      "DataF1": 0.45062462026277816,
+      "ComponentSat": 0.4943049318421803,
+      "ECF": 0.4430222786114814,
+      "AllConstraintPass": 0.0
+    },
+    "1": {
+      "n": 240,
+      "ExecRate": 0.7208333333333333,
+      "CoreStructF1": 0.740436507936508,
+      "DataF1": 0.495518704107824,
+      "ComponentSat": 0.46957614755223787,
+      "ECF": 0.483507791048615,
+      "AllConstraintPass": 0.0
+    },
+    "2": {
+      "n": 240,
+      "ExecRate": 0.625,
+      "CoreStructF1": 0.642797619047619,
+      "DataF1": 0.36228280957692,
+      "ComponentSat": 0.39270461039760407,
+      "ECF": 0.34118813239784723,
+      "AllConstraintPass": 0.0
+    },
+    "3": {
+      "n": 240,
+      "ExecRate": 0.6583333333333333,
+      "CoreStructF1": 0.5504761904761906,
+      "DataF1": 0.3743323074843972,
+      "ComponentSat": 0.3871657638652762,
+      "ECF": 0.2944568550987675,
+      "AllConstraintPass": 0.0
+    },
+    "4": {
+      "n": 240,
+      "ExecRate": 0.3375,
+      "CoreStructF1": 0.3407142857142857,
+      "DataF1": 0.21759266425868595,
+      "ComponentSat": 0.20843791427887484,
+      "ECF": 0.13114492501913474,
+      "AllConstraintPass": 0.0
+    }
+  },
+  "paired_change_from_L0": {
+    "1": {
+      "ExecRate": 0.025,
+      "CoreStructF1": 0.06180555555555556,
+      "DataF1": 0.044894083845045805,
+      "ComponentSat": -0.024728784289942417,
+      "ECF": 0.04048551243713362,
+      "AllConstraintPass": 0.0
+    },
+    "2": {
+      "ExecRate": -0.07083333333333333,
+      "CoreStructF1": -0.035833333333333335,
+      "DataF1": -0.08834181068585815,
+      "ComponentSat": -0.10160032144457623,
+      "ECF": -0.10183414621363412,
+      "AllConstraintPass": 0.0
+    },
+    "3": {
+      "ExecRate": -0.0375,
+      "CoreStructF1": -0.1281547619047619,
+      "DataF1": -0.0762923127783809,
+      "ComponentSat": -0.10713916797690409,
+      "ECF": -0.14856542351271387,
+      "AllConstraintPass": 0.0
+    },
+    "4": {
+      "ExecRate": -0.35833333333333334,
+      "CoreStructF1": -0.33791666666666664,
+      "DataF1": -0.23303195600409224,
+      "ComponentSat": -0.2858670175633054,
+      "ECF": -0.31187735359234664,
+      "AllConstraintPass": 0.0
+    }
+  },
+  "mean_within_family_slope_per_level": {
+    "ExecRate": -0.07791666666666666,
+    "CoreStructF1": -0.08657936507936509,
+    "DataF1": -0.058725030863161116,
+    "ComponentSat": -0.06541444188135725,
+    "ECF": -0.08128056431345407,
+    "AllConstraintPass": 0.0
+  },
+  "slope_family_clustered_bootstrap_95ci": {
+    "ExecRate": [
+      -0.09205298013245033,
+      -0.06375838926174497
+    ],
+    "CoreStructF1": [
+      -0.09753968253968254,
+      -0.07581751581751582
+    ],
+    "DataF1": [
+      -0.06856721581290356,
+      -0.048525640964274315
+    ],
+    "ComponentSat": [
+      -0.07148916463946246,
+      -0.059535263573493806
+    ],
+    "ECF": [
+      -0.08994304872089805,
+      -0.07220941859344548
+    ],
+    "AllConstraintPass": [
+      0.0,
+      0.0
+    ]
+  }
+}

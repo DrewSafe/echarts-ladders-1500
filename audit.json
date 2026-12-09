@@ -1,0 +1,104 @@
+{
+  "cases": 1500,
+  "families": 300,
+  "chart_types": 12,
+  "split_counts": {
+    "retrieval": 180,
+    "validation": 120,
+    "test": 1200
+  },
+  "split_families": {
+    "retrieval": 36,
+    "validation": 24,
+    "test": 240
+  },
+  "replication_cases": 240,
+  "scenarios": {
+    "qwen_full": {
+      "cases": 1200,
+      "scope": "test",
+      "mean_ecf": 0.3386639964351692,
+      "execution_rate": 0.6075,
+      "length_errors": 149
+    },
+    "qwen_replication": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.3873357930437062,
+      "execution_rate": 0.6541666666666667,
+      "length_errors": 23
+    },
+    "llama_replication": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.4480302212576921,
+      "execution_rate": 0.6625,
+      "length_errors": 50
+    },
+    "mistral_replication": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.416347075810752,
+      "execution_rate": 0.625,
+      "length_errors": 3
+    },
+    "qwen_type_shot1": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.7749189902894124,
+      "execution_rate": 0.8875,
+      "length_errors": 27
+    },
+    "qwen_pd_rag1": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.9510488084446418,
+      "execution_rate": 0.9958333333333333,
+      "length_errors": 1
+    },
+    "qwen_rag1": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.9789023569023568,
+      "execution_rate": 0.9958333333333333,
+      "length_errors": 0
+    },
+    "qwen_refine1": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.4237807381153296,
+      "execution_rate": 0.7125,
+      "length_errors": 7
+    },
+    "qwen_same_type_level_unranked_pd": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.9708455433455434,
+      "execution_rate": 0.9958333333333333,
+      "length_errors": 1
+    },
+    "qwen_cross_type_level_tfidf_pd": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.5086508190900335,
+      "execution_rate": 0.7333333333333333,
+      "length_errors": 10
+    },
+    "literal_demo_copy": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.76807097343092,
+      "execution_rate": 1.0,
+      "length_errors": 0
+    },
+    "grok46_direct_post_review": {
+      "cases": 240,
+      "scope": "replication",
+      "mean_ecf": 0.8851906400199246,
+      "execution_rate": 0.9833333333333333,
+      "length_errors": 0
+    }
+  },
+  "portability_change": "The release evaluator differs from the frozen source only in locating Node on PATH instead of a local absolute path.",
+  "publication_status": "release_candidate"
+}

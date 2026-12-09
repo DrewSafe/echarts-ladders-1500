@@ -1,0 +1,270 @@
+{
+  "design": {
+    "cases": 240,
+    "families": 48,
+    "levels": 5,
+    "draws": 4000,
+    "cluster": "template_family_id",
+    "strata": "chart_type",
+    "comparison": "paired_against_qwen_direct_same_cases"
+  },
+  "retrieval_audit": {
+    "rag1": {
+      "method": "query_tfidf_top1",
+      "unique_demonstrations": 90,
+      "all_demonstrations_from_retrieval_split": true,
+      "target_demo_family_overlap": 0,
+      "chart_type_match_rate": 1.0,
+      "ladder_level_match_rate": 1.0,
+      "identical_table_count": 0
+    },
+    "rag1_pattern_disjoint": {
+      "method": "query_tfidf_top1_cosine_below_0.98",
+      "unique_demonstrations": 78,
+      "all_demonstrations_from_retrieval_split": true,
+      "target_demo_family_overlap": 0,
+      "chart_type_match_rate": 1.0,
+      "ladder_level_match_rate": 0.525,
+      "identical_table_count": 0
+    },
+    "type_shot1": {
+      "method": "fixed_l0_demonstration_per_chart_type_no_query_ranking",
+      "unique_demonstrations": 12,
+      "all_demonstrations_from_retrieval_split": true,
+      "target_demo_family_overlap": 0,
+      "chart_type_match_rate": 1.0,
+      "ladder_level_match_rate": 0.2,
+      "identical_table_count": 0
+    }
+  },
+  "conditions": {
+    "rag1": {
+      "overall": {
+        "ExecRate": 0.9958333333333333,
+        "CoreStructF1": 0.9958333333333333,
+        "DataF1": 0.95,
+        "ComponentSat": 0.9908737373737374,
+        "ECF": 0.9789023569023568,
+        "AllConstraintPass": 0.7208333333333333
+      },
+      "paired_ecf_delta_vs_direct": 0.5915665638586507,
+      "paired_ecf_delta_family_clustered_stratified_95ci": [
+        0.5681380654757157,
+        0.6154798910928881
+      ],
+      "mean_within_family_slope": -0.005160493827160494,
+      "slope_family_clustered_stratified_95ci": [
+        -0.013493827160493828,
+        -0.0005308641975308633
+      ],
+      "by_ladder_level_ecf": {
+        "0": {
+          "mean": 0.9879050925925926,
+          "family_clustered_stratified_95ci": [
+            0.9850115740740741,
+            0.9907407407407408
+          ]
+        },
+        "1": {
+          "mean": 0.9813464506172839,
+          "family_clustered_stratified_95ci": [
+            0.9781635802469135,
+            0.9858024691358024
+          ]
+        },
+        "2": {
+          "mean": 0.9821969696969698,
+          "family_clustered_stratified_95ci": [
+            0.9797664141414142,
+            0.9843381734006734
+          ]
+        },
+        "3": {
+          "mean": 0.9805748456790123,
+          "family_clustered_stratified_95ci": [
+            0.9790123456790124,
+            0.9828317901234568
+          ]
+        },
+        "4": {
+          "mean": 0.962488425925926,
+          "family_clustered_stratified_95ci": [
+            0.9208217592592592,
+            0.985
+          ]
+        }
+      }
+    },
+    "rag1_pattern_disjoint": {
+      "overall": {
+        "ExecRate": 0.9958333333333333,
+        "CoreStructF1": 0.9958333333333333,
+        "DataF1": 0.9508680555555556,
+        "ComponentSat": 0.9064450364450365,
+        "ECF": 0.9510488084446418,
+        "AllConstraintPass": 0.5416666666666666
+      },
+      "paired_ecf_delta_vs_direct": 0.5637130154009355,
+      "paired_ecf_delta_family_clustered_stratified_95ci": [
+        0.5414556790186501,
+        0.5877445867584985
+      ],
+      "mean_within_family_slope": -0.0006433998100664748,
+      "slope_family_clustered_stratified_95ci": [
+        -0.008140474494641161,
+        0.0052222815764482455
+      ],
+      "by_ladder_level_ecf": {
+        "0": {
+          "mean": 0.9867476851851852,
+          "family_clustered_stratified_95ci": [
+            0.9844907407407407,
+            0.9893518518518518
+          ]
+        },
+        "1": {
+          "mean": 0.9243579144620812,
+          "family_clustered_stratified_95ci": [
+            0.9156966490299824,
+            0.9319582231040564
+          ]
+        },
+        "2": {
+          "mean": 0.9096222643097643,
+          "family_clustered_stratified_95ci": [
+            0.9020991161616162,
+            0.9171348905723905
+          ]
+        },
+        "3": {
+          "mean": 0.9776130698005697,
+          "family_clustered_stratified_95ci": [
+            0.9720619658119659,
+            0.9833333333333334
+          ]
+        },
+        "4": {
+          "mean": 0.9569031084656084,
+          "family_clustered_stratified_95ci": [
+            0.9211805555555556,
+            0.9830439814814814
+          ]
+        }
+      }
+    },
+    "type_shot1": {
+      "overall": {
+        "ExecRate": 0.8875,
+        "CoreStructF1": 0.8868055555555556,
+        "DataF1": 0.8412847222222222,
+        "ComponentSat": 0.596666693090459,
+        "ECF": 0.7749189902894124,
+        "AllConstraintPass": 0.17083333333333334
+      },
+      "paired_ecf_delta_vs_direct": 0.3875831972457061,
+      "paired_ecf_delta_family_clustered_stratified_95ci": [
+        0.361925892747047,
+        0.4126765874817757
+      ],
+      "mean_within_family_slope": -0.1261737865534129,
+      "slope_family_clustered_stratified_95ci": [
+        -0.14289208845632795,
+        -0.10980983662129733
+      ],
+      "by_ladder_level_ecf": {
+        "0": {
+          "mean": 0.9846643518518517,
+          "family_clustered_stratified_95ci": [
+            0.9795138888888889,
+            0.9898148148148148
+          ]
+        },
+        "1": {
+          "mean": 0.8981233465608466,
+          "family_clustered_stratified_95ci": [
+            0.8898478835978837,
+            0.9053571428571429
+          ]
+        },
+        "2": {
+          "mean": 0.7953335437710437,
+          "family_clustered_stratified_95ci": [
+            0.752662037037037,
+            0.8337805134680134
+          ]
+        },
+        "3": {
+          "mean": 0.7872332337962176,
+          "family_clustered_stratified_95ci": [
+            0.7387914131577057,
+            0.8230627926496735
+          ]
+        },
+        "4": {
+          "mean": 0.40924047546710174,
+          "family_clustered_stratified_95ci": [
+            0.3270532651616589,
+            0.4924492099296364
+          ]
+        }
+      }
+    },
+    "self_refine1": {
+      "overall": {
+        "ExecRate": 0.7125,
+        "CoreStructF1": 0.6823015873015873,
+        "DataF1": 0.4474262288416279,
+        "ComponentSat": 0.48138995716943356,
+        "ECF": 0.4237807381153296,
+        "AllConstraintPass": 0.008333333333333333
+      },
+      "paired_ecf_delta_vs_direct": 0.036444945071623464,
+      "paired_ecf_delta_family_clustered_stratified_95ci": [
+        0.01742979068802279,
+        0.05660851289943362
+      ],
+      "mean_within_family_slope": -0.08692675740236912,
+      "slope_family_clustered_stratified_95ci": [
+        -0.10573555307726668,
+        -0.0688832491190555
+      ],
+      "by_ladder_level_ecf": {
+        "0": {
+          "mean": 0.552032227032227,
+          "family_clustered_stratified_95ci": [
+            0.49797979797979797,
+            0.606179353054353
+          ]
+        },
+        "1": {
+          "mean": 0.5667428716125826,
+          "family_clustered_stratified_95ci": [
+            0.5277272190552634,
+            0.6038930386969602
+          ]
+        },
+        "2": {
+          "mean": 0.4314631137571641,
+          "family_clustered_stratified_95ci": [
+            0.370530874699925,
+            0.4854273593880764
+          ]
+        },
+        "3": {
+          "mean": 0.33579120469600343,
+          "family_clustered_stratified_95ci": [
+            0.27677387264509945,
+            0.3936883727381341
+          ]
+        },
+        "4": {
+          "mean": 0.23287427347867104,
+          "family_clustered_stratified_95ci": [
+            0.1712352458672436,
+            0.29455489963553333
+          ]
+        }
+      }
+    }
+  }
+}

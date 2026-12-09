@@ -1,0 +1,138 @@
+{
+  "design": {
+    "cases": 240,
+    "retrieval_corpus_cases": 180,
+    "selector": "query TF-IDF top-1",
+    "analysis": "descriptive post-hoc analysis of the frozen selection and outputs"
+  },
+  "similarity": {
+    "min": 0.8432094000199657,
+    "mean": 0.9852008673383753,
+    "max": 1.0000000000000002,
+    "spearman_similarity_vs_ecf_delta": -0.06483928307716477
+  },
+  "overall_mean_delta_vs_direct": {
+    "ExecRate": 0.3416666666666667,
+    "CoreStructF1": 0.3793650793650794,
+    "DataF1": 0.5471612994063862,
+    "ComponentSat": 0.5506452894679055,
+    "ECF": 0.5915665638586507,
+    "AllConstraintPass": 0.7208333333333333
+  },
+  "candidate_pattern_disjoint_selectors": {
+    "exclude_cosine_ge_0.999999": {
+      "eligible_targets": 240,
+      "mean_selected_similarity": 0.9497046517085739,
+      "chart_type_match_rate": 1.0,
+      "ladder_level_match_rate": 0.525
+    },
+    "exclude_cosine_ge_0.98": {
+      "eligible_targets": 240,
+      "mean_selected_similarity": 0.9497046517085739,
+      "chart_type_match_rate": 1.0,
+      "ladder_level_match_rate": 0.525
+    }
+  },
+  "quartiles": [
+    {
+      "quartile": 1,
+      "n": 60,
+      "similarity_range": [
+        0.8432094000199657,
+        0.9999999999999997
+      ],
+      "mean_similarity": 0.9408034693535013,
+      "mean_rag": {
+        "ExecRate": 1.0,
+        "CoreStructF1": 1.0,
+        "DataF1": 0.9833333333333333,
+        "ComponentSat": 1.0,
+        "ECF": 0.9944444444444444,
+        "AllConstraintPass": 0.8333333333333334
+      },
+      "mean_delta_vs_direct": {
+        "ExecRate": 0.31666666666666665,
+        "CoreStructF1": 0.6055555555555556,
+        "DataF1": 0.6853101336228271,
+        "ComponentSat": 0.6380200574498491,
+        "ECF": 0.6931670560280568,
+        "AllConstraintPass": 0.8333333333333334
+      }
+    },
+    {
+      "quartile": 2,
+      "n": 60,
+      "similarity_range": [
+        0.9999999999999997,
+        0.9999999999999999
+      ],
+      "mean_similarity": 0.9999999999999999,
+      "mean_rag": {
+        "ExecRate": 1.0,
+        "CoreStructF1": 1.0,
+        "DataF1": 0.9486111111111111,
+        "ComponentSat": 0.9924444444444445,
+        "ECF": 0.9803518518518518,
+        "AllConstraintPass": 0.7
+      },
+      "mean_delta_vs_direct": {
+        "ExecRate": 0.2833333333333333,
+        "CoreStructF1": 0.19333333333333333,
+        "DataF1": 0.4240638360607401,
+        "ComponentSat": 0.4698973465534264,
+        "ECF": 0.4646830670953478,
+        "AllConstraintPass": 0.7
+      }
+    },
+    {
+      "quartile": 3,
+      "n": 60,
+      "similarity_range": [
+        0.9999999999999999,
+        1.0
+      ],
+      "mean_similarity": 1.0,
+      "mean_rag": {
+        "ExecRate": 1.0,
+        "CoreStructF1": 1.0,
+        "DataF1": 0.9743055555555556,
+        "ComponentSat": 0.9877171717171718,
+        "ECF": 0.9873409090909091,
+        "AllConstraintPass": 0.7666666666666667
+      },
+      "mean_delta_vs_direct": {
+        "ExecRate": 0.4,
+        "CoreStructF1": 0.23333333333333334,
+        "DataF1": 0.4564398127672122,
+        "ComponentSat": 0.538030714612758,
+        "ECF": 0.575033450467661,
+        "AllConstraintPass": 0.7666666666666667
+      }
+    },
+    {
+      "quartile": 4,
+      "n": 60,
+      "similarity_range": [
+        1.0,
+        1.0000000000000002
+      ],
+      "mean_similarity": 1.0000000000000002,
+      "mean_rag": {
+        "ExecRate": 0.9833333333333333,
+        "CoreStructF1": 0.9833333333333333,
+        "DataF1": 0.89375,
+        "ComponentSat": 0.9833333333333333,
+        "ECF": 0.9534722222222223,
+        "AllConstraintPass": 0.5833333333333334
+      },
+      "mean_delta_vs_direct": {
+        "ExecRate": 0.36666666666666664,
+        "CoreStructF1": 0.48523809523809525,
+        "DataF1": 0.6228314151747656,
+        "ComponentSat": 0.5566330392555883,
+        "ECF": 0.6333826818435372,
+        "AllConstraintPass": 0.5833333333333334
+      }
+    }
+  ]
+}

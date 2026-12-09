@@ -1,0 +1,1464 @@
+{
+  "protocol": "post_review_grok46_replication_v1",
+  "cases": 240,
+  "model": "grok-4.6",
+  "endpoint": "https://api.x.ai/v1",
+  "temperature": 0,
+  "reasoning_effort": "low",
+  "max_tokens": 4096,
+  "pricing_checked_utc_date": "2026-12-02",
+  "pricing_source": "https://docs.x.ai/developers/pricing",
+  "conservative_input_usd_per_m": 2.0,
+  "output_usd_per_m": 6.0,
+  "planned_cost_ceiling_usd": 6.928382,
+  "heldout_reference_visible_to_model": false,
+  "heldout_contract_visible_to_model": false,
+  "source_sha256": {
+    "data/complex_echarts_ladder_replication_v2/inputs.jsonl": "542275991dd1b19983359e9401f56ec1da3fee54f9eda08114fbdbc47cc62d8a",
+    "data/complex_echarts_ladder_replication_v2/freeze.json": "8eab3a82e7d7509fa6e1ec8ff0e62d555d81aa016c79a34ebbda25ccaef1c085",
+    "configs/models.json": "0150dde4a56dc3268ecb421f95a0f73629f2348956a34339884d6f4c8d2bac0e",
+    "src/run_grok_rebuttal_budgeted.py": "52c5dd0003b4081736197bf8e11bcf1858bcc624860bfaad67f627d3b825a1bb"
+  },
+  "requests": [
+    {
+      "id": "cecl2-01-04-L0",
+      "request_hash": "8827603ebd9097d2f967ad2ecbf0468c8fe94f198e230fd52af44993cfb9c285",
+      "prompt_token_ceiling": 1817,
+      "max_cost_usd": 0.02821
+    },
+    {
+      "id": "cecl2-01-04-L1",
+      "request_hash": "f9358d18b860977459682cccf08df357c0f97182c69854fd713c1ef0dce5620d",
+      "prompt_token_ceiling": 1879,
+      "max_cost_usd": 0.028334
+    },
+    {
+      "id": "cecl2-01-04-L2",
+      "request_hash": "c798b01932d72675579478fb64bcf52072bf5990322f566da4b901c0415624c7",
+      "prompt_token_ceiling": 1959,
+      "max_cost_usd": 0.028494
+    },
+    {
+      "id": "cecl2-01-04-L3",
+      "request_hash": "4a8dd59aa9455ae3302c56d7f607e76c8e79d3d551982632554cb9080081f39e",
+      "prompt_token_ceiling": 2071,
+      "max_cost_usd": 0.028718
+    },
+    {
+      "id": "cecl2-01-04-L4",
+      "request_hash": "9b78db947305760bc8c54bb8d30db077ea8f171db1013b14ce3f78e676a27b9d",
+      "prompt_token_ceiling": 2207,
+      "max_cost_usd": 0.02899
+    },
+    {
+      "id": "cecl2-01-05-L0",
+      "request_hash": "99debe8ef7f9ab877135fb4807853beef3c6d2efb770a2c35adccd6a7e109b5e",
+      "prompt_token_ceiling": 1952,
+      "max_cost_usd": 0.02848
+    },
+    {
+      "id": "cecl2-01-05-L1",
+      "request_hash": "c796471afbcf48720f4da40e4f4ae4501027d4477fe7c142e662768f8a25316f",
+      "prompt_token_ceiling": 2014,
+      "max_cost_usd": 0.028604
+    },
+    {
+      "id": "cecl2-01-05-L2",
+      "request_hash": "df09f725e31cb5258f002332156e0c2dd9873851a55ba20def70d9eeedf21743",
+      "prompt_token_ceiling": 2094,
+      "max_cost_usd": 0.028764
+    },
+    {
+      "id": "cecl2-01-05-L3",
+      "request_hash": "d12a83f140324ae33ee724a9763e3f0b2384263274950e94f5d1d45e9fe41d8b",
+      "prompt_token_ceiling": 2206,
+      "max_cost_usd": 0.028988
+    },
+    {
+      "id": "cecl2-01-05-L4",
+      "request_hash": "7a5c0a1d6e7f1c84f1232368bf0dd3ab6ad5c583b44b7711431cea2bc938ca3f",
+      "prompt_token_ceiling": 2342,
+      "max_cost_usd": 0.02926
+    },
+    {
+      "id": "cecl2-01-06-L0",
+      "request_hash": "58051f94fe4c704907520084ddc5388252ffaf9252791389f3323b7b694054df",
+      "prompt_token_ceiling": 2119,
+      "max_cost_usd": 0.028814
+    },
+    {
+      "id": "cecl2-01-06-L1",
+      "request_hash": "9b9e6875b9762964ad1c7320045101c778a90548f4a777ee7cbee7ab141af199",
+      "prompt_token_ceiling": 2181,
+      "max_cost_usd": 0.028938
+    },
+    {
+      "id": "cecl2-01-06-L2",
+      "request_hash": "ead24d67902f4ec9b11f6c636e22438ae1a75a4d7359ca1a2e9c224b5c7877e8",
+      "prompt_token_ceiling": 2261,
+      "max_cost_usd": 0.029098
+    },
+    {
+      "id": "cecl2-01-06-L3",
+      "request_hash": "45e8db674dca061b7b3244dd1beb572ca6a1009f473c9626eba2f33375f98e53",
+      "prompt_token_ceiling": 2373,
+      "max_cost_usd": 0.029322
+    },
+    {
+      "id": "cecl2-01-06-L4",
+      "request_hash": "26ad1c6377bb0fb9e850fbe7579203bf71f99543e58cb0761c31e9f2aeaf4632",
+      "prompt_token_ceiling": 2509,
+      "max_cost_usd": 0.029594
+    },
+    {
+      "id": "cecl2-01-07-L0",
+      "request_hash": "8a84d2d243c1cbff5f58dd0fc29c4f5b9caa84d0721e8b3bac179db61dbd0383",
+      "prompt_token_ceiling": 2023,
+      "max_cost_usd": 0.028622
+    },
+    {
+      "id": "cecl2-01-07-L1",
+      "request_hash": "2dec5911a4ed3b165135d0c74602ede26165e7ecf68a9b8ff7f944157943a636",
+      "prompt_token_ceiling": 2085,
+      "max_cost_usd": 0.028746
+    },
+    {
+      "id": "cecl2-01-07-L2",
+      "request_hash": "9a1de0fb9b2233b5460fe469f3124118eee9c74ae29d99be48a6d98bf8631285",
+      "prompt_token_ceiling": 2165,
+      "max_cost_usd": 0.028906
+    },
+    {
+      "id": "cecl2-01-07-L3",
+      "request_hash": "ed2dc9fa08c89fa21f2d4174f26ece8937f1f3e4eb60d0e90ad0538fb58cf9ce",
+      "prompt_token_ceiling": 2277,
+      "max_cost_usd": 0.02913
+    },
+    {
+      "id": "cecl2-01-07-L4",
+      "request_hash": "98a9c7a74d1d1abd06ad216b431dec0381cf9f28de1e60fa414ce64c831e336d",
+      "prompt_token_ceiling": 2413,
+      "max_cost_usd": 0.029402
+    },
+    {
+      "id": "cecl2-02-04-L0",
+      "request_hash": "514197328741fcc1d266162d6080d1c1e8c89d60e9585c054ea9baac54ebc277",
+      "prompt_token_ceiling": 1990,
+      "max_cost_usd": 0.028556
+    },
+    {
+      "id": "cecl2-02-04-L1",
+      "request_hash": "dea90a5af3d3941afde99b1e0884b7b23563cd4059067947da2f6565c7711981",
+      "prompt_token_ceiling": 2052,
+      "max_cost_usd": 0.02868
+    },
+    {
+      "id": "cecl2-02-04-L2",
+      "request_hash": "be9b00cb5253c604d18c444f67627c09a7f43aa2acf223c85be0b29a9d4dba2a",
+      "prompt_token_ceiling": 2132,
+      "max_cost_usd": 0.02884
+    },
+    {
+      "id": "cecl2-02-04-L3",
+      "request_hash": "2644db8f16509cc17d626b56c35006cd522cc95cb88d30d728b84c552c0308e8",
+      "prompt_token_ceiling": 2244,
+      "max_cost_usd": 0.029064
+    },
+    {
+      "id": "cecl2-02-04-L4",
+      "request_hash": "f498a96870de14adb681ba905694ddba292ca5746aa739a3a30a83cecd73a6d8",
+      "prompt_token_ceiling": 2380,
+      "max_cost_usd": 0.029336
+    },
+    {
+      "id": "cecl2-02-05-L0",
+      "request_hash": "e89c0ab9f14e1a7b2f85ee3207ab8a9f33df7ea04b61470a975f2a4d358b3c4f",
+      "prompt_token_ceiling": 1991,
+      "max_cost_usd": 0.028558
+    },
+    {
+      "id": "cecl2-02-05-L1",
+      "request_hash": "137efa43a4c27c2528310480f591eeb1dfb933567b2e2e7bc01f8528e8727cf9",
+      "prompt_token_ceiling": 2053,
+      "max_cost_usd": 0.028682
+    },
+    {
+      "id": "cecl2-02-05-L2",
+      "request_hash": "f9903f890aaa149c751b632f4557cdcdface7d3dd34af29a80c158c1dda04068",
+      "prompt_token_ceiling": 2133,
+      "max_cost_usd": 0.028842
+    },
+    {
+      "id": "cecl2-02-05-L3",
+      "request_hash": "c0422b389f96087313ae5540cc52de27334d94f817c64deda3ab558e0621f178",
+      "prompt_token_ceiling": 2245,
+      "max_cost_usd": 0.029066
+    },
+    {
+      "id": "cecl2-02-05-L4",
+      "request_hash": "2af8b4c8b3e6132b0cc02f49d9852a6f2ef7e31893340ae6da51a132e983f616",
+      "prompt_token_ceiling": 2381,
+      "max_cost_usd": 0.029338
+    },
+    {
+      "id": "cecl2-02-06-L0",
+      "request_hash": "d5d26d66d0d025fbe0bfd48a1bc6c1227b8a16983de9d568675e1f63c0ee319e",
+      "prompt_token_ceiling": 1991,
+      "max_cost_usd": 0.028558
+    },
+    {
+      "id": "cecl2-02-06-L1",
+      "request_hash": "ddda61bdd315ced6c9a80d2505b7c4ded5b2dea993ef842f1de34b38e0dcd29e",
+      "prompt_token_ceiling": 2053,
+      "max_cost_usd": 0.028682
+    },
+    {
+      "id": "cecl2-02-06-L2",
+      "request_hash": "7a9cf515327b336a9f071bf297692660d8a123ad948b3461040abb4f9bc1c0f1",
+      "prompt_token_ceiling": 2133,
+      "max_cost_usd": 0.028842
+    },
+    {
+      "id": "cecl2-02-06-L3",
+      "request_hash": "465383cec0b931abd61dc6be0eaf00effed74e8a7cc52aef91d8d268d1854b1f",
+      "prompt_token_ceiling": 2245,
+      "max_cost_usd": 0.029066
+    },
+    {
+      "id": "cecl2-02-06-L4",
+      "request_hash": "4a02de27a14ebbc3a2a656a27485347179c1ffd97691b139a8df9462013cc944",
+      "prompt_token_ceiling": 2381,
+      "max_cost_usd": 0.029338
+    },
+    {
+      "id": "cecl2-02-07-L0",
+      "request_hash": "eef33486ce3aeea6891bede4b7a21b3b99a320fd751890bcd3e9f1d6460fa9ce",
+      "prompt_token_ceiling": 2090,
+      "max_cost_usd": 0.028756
+    },
+    {
+      "id": "cecl2-02-07-L1",
+      "request_hash": "39578afbe40a697a8d70d2fc55626c92d8b327904556add6e87aadf9e18409ad",
+      "prompt_token_ceiling": 2152,
+      "max_cost_usd": 0.02888
+    },
+    {
+      "id": "cecl2-02-07-L2",
+      "request_hash": "0b2e11dd173ec9cf5afbd40d7d321550fa3ad34a52531e93f5e3b8b3d6ffa3c6",
+      "prompt_token_ceiling": 2232,
+      "max_cost_usd": 0.02904
+    },
+    {
+      "id": "cecl2-02-07-L3",
+      "request_hash": "cfca4cce5abe44c660f5b8c910bddd3702e458b5692153a76e17e8fb85c43409",
+      "prompt_token_ceiling": 2344,
+      "max_cost_usd": 0.029264
+    },
+    {
+      "id": "cecl2-02-07-L4",
+      "request_hash": "f1bfead846c78db76040844090a4b0836fd9c34e61cf27db3384361339291ce6",
+      "prompt_token_ceiling": 2480,
+      "max_cost_usd": 0.029536
+    },
+    {
+      "id": "cecl2-03-04-L0",
+      "request_hash": "60bd6828ff7928529e1bbe8b45e143f5e0f5ec670d820dd442888e6ef2d83d9f",
+      "prompt_token_ceiling": 1892,
+      "max_cost_usd": 0.02836
+    },
+    {
+      "id": "cecl2-03-04-L1",
+      "request_hash": "80a470b1398182590249d460857ab847c9d037a338c79db6817ebdbd924593ff",
+      "prompt_token_ceiling": 1954,
+      "max_cost_usd": 0.028484
+    },
+    {
+      "id": "cecl2-03-04-L2",
+      "request_hash": "585cf7ceeb4ab73d98874a41bb6b4bc41c7465a2fbd1b3f8d047c58eeddd86f0",
+      "prompt_token_ceiling": 2034,
+      "max_cost_usd": 0.028644
+    },
+    {
+      "id": "cecl2-03-04-L3",
+      "request_hash": "1299594e4b413f36ede95a803d41a73348e6a512099a43c3dddc39de9b72416b",
+      "prompt_token_ceiling": 2146,
+      "max_cost_usd": 0.028868
+    },
+    {
+      "id": "cecl2-03-04-L4",
+      "request_hash": "177e6a3db17bd60d955bc68edca3361ebd5ac9247af9a3073b93fb9871012134",
+      "prompt_token_ceiling": 2282,
+      "max_cost_usd": 0.02914
+    },
+    {
+      "id": "cecl2-03-05-L0",
+      "request_hash": "2d3a4fda832eecbf7856c89f42c0b97944875bd5c26e10748f6b1932d37f1f9c",
+      "prompt_token_ceiling": 1917,
+      "max_cost_usd": 0.02841
+    },
+    {
+      "id": "cecl2-03-05-L1",
+      "request_hash": "1fd5ecb72eed275c77e31fdaffcf675c3cc3f39a48052887b0ef7754a9e9a207",
+      "prompt_token_ceiling": 1979,
+      "max_cost_usd": 0.028534
+    },
+    {
+      "id": "cecl2-03-05-L2",
+      "request_hash": "962a3cbc573ce4140c590f0f1e5416e5251ec4e6bc4155bf9ed652ae61057c8a",
+      "prompt_token_ceiling": 2059,
+      "max_cost_usd": 0.028694
+    },
+    {
+      "id": "cecl2-03-05-L3",
+      "request_hash": "10910aaf4f1d78586f1aabfcf7781c2585beb2e4798fa27a5016a691c7d4308b",
+      "prompt_token_ceiling": 2171,
+      "max_cost_usd": 0.028918
+    },
+    {
+      "id": "cecl2-03-05-L4",
+      "request_hash": "036cfe5a3eb41b56c0818cd95dd0f450c09e402a267d09c5959d96e40188475d",
+      "prompt_token_ceiling": 2307,
+      "max_cost_usd": 0.02919
+    },
+    {
+      "id": "cecl2-03-06-L0",
+      "request_hash": "7c3ef4d2f5765e141ae9e4d5dd665509ed7067b3d4805819efc9c3fecfae7cfd",
+      "prompt_token_ceiling": 1942,
+      "max_cost_usd": 0.02846
+    },
+    {
+      "id": "cecl2-03-06-L1",
+      "request_hash": "ff4b741b8fcc1925b1bd952fd67f128d45c7241ce2ce48ee9fa9e32a7a88bdf7",
+      "prompt_token_ceiling": 2004,
+      "max_cost_usd": 0.028584
+    },
+    {
+      "id": "cecl2-03-06-L2",
+      "request_hash": "39e59bb453ea648021df536eeb10e46d411b2b1e8c897eb646d0a00594348a2c",
+      "prompt_token_ceiling": 2084,
+      "max_cost_usd": 0.028744
+    },
+    {
+      "id": "cecl2-03-06-L3",
+      "request_hash": "9aa861978e261e7c70214ee4d0643293fa46c729f0b940fe241b5e776e15fcc0",
+      "prompt_token_ceiling": 2196,
+      "max_cost_usd": 0.028968
+    },
+    {
+      "id": "cecl2-03-06-L4",
+      "request_hash": "c4363b88e92395450194a3ad81fd5b62ac187f2f68b7194aeb0e09f538315c8e",
+      "prompt_token_ceiling": 2332,
+      "max_cost_usd": 0.02924
+    },
+    {
+      "id": "cecl2-03-07-L0",
+      "request_hash": "5e9ac1a118e5c4c10997792ee09347d20acb34f22892491acf202f8a45885b92",
+      "prompt_token_ceiling": 1892,
+      "max_cost_usd": 0.02836
+    },
+    {
+      "id": "cecl2-03-07-L1",
+      "request_hash": "e839df08cba0fe37487479866a1ca9816615c61da215ec6d0b7edc8c7328f406",
+      "prompt_token_ceiling": 1954,
+      "max_cost_usd": 0.028484
+    },
+    {
+      "id": "cecl2-03-07-L2",
+      "request_hash": "d59a09757fce396b229411fe1792d82d91ec02f5bbb630fbb549dc3e810ef85d",
+      "prompt_token_ceiling": 2034,
+      "max_cost_usd": 0.028644
+    },
+    {
+      "id": "cecl2-03-07-L3",
+      "request_hash": "1fa3f02fecd1cafe832336dff300a22c0ef48741433810904eebf634b5062449",
+      "prompt_token_ceiling": 2146,
+      "max_cost_usd": 0.028868
+    },
+    {
+      "id": "cecl2-03-07-L4",
+      "request_hash": "6f8a326539feddc35962a2b06673b8c1b26b4465a6d784e72e1b9dcdcd60c593",
+      "prompt_token_ceiling": 2282,
+      "max_cost_usd": 0.02914
+    },
+    {
+      "id": "cecl2-04-04-L0",
+      "request_hash": "71ba94cec47ce027b81ecbae5ee33c77769466af7035f190f1670547e1b4897c",
+      "prompt_token_ceiling": 2223,
+      "max_cost_usd": 0.029022
+    },
+    {
+      "id": "cecl2-04-04-L1",
+      "request_hash": "8bb03aed806caf498d70d33a6fae214d5bfcc61a0dfefbfe4fb9366ee01c0b1b",
+      "prompt_token_ceiling": 2285,
+      "max_cost_usd": 0.029146
+    },
+    {
+      "id": "cecl2-04-04-L2",
+      "request_hash": "369344a7e4f0710bac018e4e4de9d88866ddb7af93b19f16b9012d5e0580fc7d",
+      "prompt_token_ceiling": 2365,
+      "max_cost_usd": 0.029306
+    },
+    {
+      "id": "cecl2-04-04-L3",
+      "request_hash": "b58f9733ecbc93a92a2569c8fce849bf623769207d0c700e2d6c43e7f7e8eb7b",
+      "prompt_token_ceiling": 2477,
+      "max_cost_usd": 0.02953
+    },
+    {
+      "id": "cecl2-04-04-L4",
+      "request_hash": "73a1a2d721a0be8c8ef0074ccaf53e37ddf92bd9a0c2ebf6c15a174ebf091509",
+      "prompt_token_ceiling": 2599,
+      "max_cost_usd": 0.029774
+    },
+    {
+      "id": "cecl2-04-05-L0",
+      "request_hash": "5b4b75e481c81f756d434170bf7ca86cd2f437a3643279e847072f7425dd791b",
+      "prompt_token_ceiling": 2315,
+      "max_cost_usd": 0.029206
+    },
+    {
+      "id": "cecl2-04-05-L1",
+      "request_hash": "a14aa4cfd5bab871d611cd9f3ac9d5c1fe96bedcf6f78792cdf5fe1ac27a2688",
+      "prompt_token_ceiling": 2377,
+      "max_cost_usd": 0.02933
+    },
+    {
+      "id": "cecl2-04-05-L2",
+      "request_hash": "7a1bcb0972cf803657cdf3c373d9d0cae537744d8d37ed10e95dc6580bcf4eb3",
+      "prompt_token_ceiling": 2457,
+      "max_cost_usd": 0.02949
+    },
+    {
+      "id": "cecl2-04-05-L3",
+      "request_hash": "4eee3da058cd70426be2df24ca5f4381f5d18ecbf3b88a6dbbef22c46a65ee88",
+      "prompt_token_ceiling": 2569,
+      "max_cost_usd": 0.029714
+    },
+    {
+      "id": "cecl2-04-05-L4",
+      "request_hash": "a1af98bf1c9259d5f61df3c0119139682245ac53a90e39fb1d0277537c68704e",
+      "prompt_token_ceiling": 2691,
+      "max_cost_usd": 0.029958
+    },
+    {
+      "id": "cecl2-04-06-L0",
+      "request_hash": "51fc0ac0e3e611bf6811c0528e32ed4a8fb99c9876f9dcbe1ac287dcd6c9c57c",
+      "prompt_token_ceiling": 2315,
+      "max_cost_usd": 0.029206
+    },
+    {
+      "id": "cecl2-04-06-L1",
+      "request_hash": "a82179d2b18c8a1999a74633f9e642d828f794b682248d04c925715b81d3ffed",
+      "prompt_token_ceiling": 2377,
+      "max_cost_usd": 0.02933
+    },
+    {
+      "id": "cecl2-04-06-L2",
+      "request_hash": "cf5c440a144faa3deeb4da676af86c39972a7a0bf7c08f828cd192758cd06153",
+      "prompt_token_ceiling": 2457,
+      "max_cost_usd": 0.02949
+    },
+    {
+      "id": "cecl2-04-06-L3",
+      "request_hash": "783e3c7c05ca5cf897ef6026f4aa3db2f5ce6554fef5b4afd9e90b59e3eb1a30",
+      "prompt_token_ceiling": 2569,
+      "max_cost_usd": 0.029714
+    },
+    {
+      "id": "cecl2-04-06-L4",
+      "request_hash": "b145ede204b37d2f5b4992edb465b47bb274ce92fe94f96dc23cf448214942e5",
+      "prompt_token_ceiling": 2691,
+      "max_cost_usd": 0.029958
+    },
+    {
+      "id": "cecl2-04-07-L0",
+      "request_hash": "8d89b0a02bc2644e176d9a2f8fd8559dfc5c22053e5b784489b221e29d255f38",
+      "prompt_token_ceiling": 2374,
+      "max_cost_usd": 0.029324
+    },
+    {
+      "id": "cecl2-04-07-L1",
+      "request_hash": "8852fce55bfeb4a3a8b67e4ee94e233d5054dc31ba4416367ad03b66eb008531",
+      "prompt_token_ceiling": 2436,
+      "max_cost_usd": 0.029448
+    },
+    {
+      "id": "cecl2-04-07-L2",
+      "request_hash": "50f0421b2660525d0ebc69e431f8e1e69dc6ef0b5438063d37fa4e12bcc2f8ae",
+      "prompt_token_ceiling": 2516,
+      "max_cost_usd": 0.029608
+    },
+    {
+      "id": "cecl2-04-07-L3",
+      "request_hash": "dc822e96a61a309a2ef17b4a14c1ec93b3f1faa22a09500942d34d43980ccdaa",
+      "prompt_token_ceiling": 2628,
+      "max_cost_usd": 0.029832
+    },
+    {
+      "id": "cecl2-04-07-L4",
+      "request_hash": "e8d9d744dfa88c1aa9c8cd24f8aa5026ff4e0d72c88f532271592bc34770dae0",
+      "prompt_token_ceiling": 2750,
+      "max_cost_usd": 0.030076
+    },
+    {
+      "id": "cecl2-05-04-L0",
+      "request_hash": "4abc67b5b44a70f0f7604a6e75d7248d45b68e97fe0b3922a1e07a3fe628a269",
+      "prompt_token_ceiling": 1857,
+      "max_cost_usd": 0.02829
+    },
+    {
+      "id": "cecl2-05-04-L1",
+      "request_hash": "e2ee18726553bacbb14aff707a35be43c94c49af1e2345fe6e0ddafb2aa72af5",
+      "prompt_token_ceiling": 1919,
+      "max_cost_usd": 0.028414
+    },
+    {
+      "id": "cecl2-05-04-L2",
+      "request_hash": "4e162e64fc81cb13eba1d21a890d75285cc530e10b6fde6a7f2ff94204ec75d2",
+      "prompt_token_ceiling": 1999,
+      "max_cost_usd": 0.028574
+    },
+    {
+      "id": "cecl2-05-04-L3",
+      "request_hash": "61d89c0a9ed72e8b2e55e89d24bb9a1ddd80b9a5b661b730a35c82358121340d",
+      "prompt_token_ceiling": 2111,
+      "max_cost_usd": 0.028798
+    },
+    {
+      "id": "cecl2-05-04-L4",
+      "request_hash": "88e2a89ed6d28595d1869bc0fc875d13cffa7faafca8377d5d4de363b5014879",
+      "prompt_token_ceiling": 2215,
+      "max_cost_usd": 0.029006
+    },
+    {
+      "id": "cecl2-05-05-L0",
+      "request_hash": "763b0e728839a8743e0a5344e3eaf9b837e941f700e7811de580cbd5fa73b66d",
+      "prompt_token_ceiling": 1900,
+      "max_cost_usd": 0.028376
+    },
+    {
+      "id": "cecl2-05-05-L1",
+      "request_hash": "bf98447e4804fb22ee739158da7ddc800266c2df9c702113c6e7316d3dd77ada",
+      "prompt_token_ceiling": 1962,
+      "max_cost_usd": 0.0285
+    },
+    {
+      "id": "cecl2-05-05-L2",
+      "request_hash": "a5408566b6c5ed968a9b1418a5c7f43d9b458d8878cd7631e4464946351e2972",
+      "prompt_token_ceiling": 2042,
+      "max_cost_usd": 0.02866
+    },
+    {
+      "id": "cecl2-05-05-L3",
+      "request_hash": "a2ce962d631ebd92828121714b6c183e4394972c7464719fc240601686ea5572",
+      "prompt_token_ceiling": 2154,
+      "max_cost_usd": 0.028884
+    },
+    {
+      "id": "cecl2-05-05-L4",
+      "request_hash": "77f7503fd7027ddb252a1eed97cbe4f3d1f247c0bf17f2f9c379d4ac88e514ce",
+      "prompt_token_ceiling": 2258,
+      "max_cost_usd": 0.029092
+    },
+    {
+      "id": "cecl2-05-06-L0",
+      "request_hash": "06e079d74a3c988b63957b0c16694e64bf4b0085f30c3639d4fcd543af3116db",
+      "prompt_token_ceiling": 1945,
+      "max_cost_usd": 0.028466
+    },
+    {
+      "id": "cecl2-05-06-L1",
+      "request_hash": "96cb2b49a63a40aa20e6f93555241e4fe2424b1cbf4c7c0205ae8d01535e6d0d",
+      "prompt_token_ceiling": 2007,
+      "max_cost_usd": 0.02859
+    },
+    {
+      "id": "cecl2-05-06-L2",
+      "request_hash": "65cfc40e8797417d4c2d32e4c8c5529cc0ebddb75323e6ecde1551c6c058f4a1",
+      "prompt_token_ceiling": 2087,
+      "max_cost_usd": 0.02875
+    },
+    {
+      "id": "cecl2-05-06-L3",
+      "request_hash": "7f38bcfebe062f85b38a775bd051ece4d9f1187d69e121d826146d87acda99f7",
+      "prompt_token_ceiling": 2199,
+      "max_cost_usd": 0.028974
+    },
+    {
+      "id": "cecl2-05-06-L4",
+      "request_hash": "02daf82d79b17fe5c429aecc94fb042259809d5094f532482ef50b2be5beb00e",
+      "prompt_token_ceiling": 2303,
+      "max_cost_usd": 0.029182
+    },
+    {
+      "id": "cecl2-05-07-L0",
+      "request_hash": "0c11609fae79c12916e6fe4ae0a9d8ce277e2f6f3ea21a4beb2ad18308652eb0",
+      "prompt_token_ceiling": 1943,
+      "max_cost_usd": 0.028462
+    },
+    {
+      "id": "cecl2-05-07-L1",
+      "request_hash": "0e07378178b7ffcf08ac2e006f5e025ac4acdee12ed0542497909663343dc292",
+      "prompt_token_ceiling": 2005,
+      "max_cost_usd": 0.028586
+    },
+    {
+      "id": "cecl2-05-07-L2",
+      "request_hash": "31ea6daa8f0afa7ea4e1f11b62e80b778df55a4b31cca9512f9f2d4cfa761d35",
+      "prompt_token_ceiling": 2085,
+      "max_cost_usd": 0.028746
+    },
+    {
+      "id": "cecl2-05-07-L3",
+      "request_hash": "67d4959cd8ff617026644d747fe289a4f104b76e1065cb0c2ef67eb0a67819d7",
+      "prompt_token_ceiling": 2197,
+      "max_cost_usd": 0.02897
+    },
+    {
+      "id": "cecl2-05-07-L4",
+      "request_hash": "1f5251517ee019e5997b9161211c9764872d33697902fc62858ab0e41b83698b",
+      "prompt_token_ceiling": 2301,
+      "max_cost_usd": 0.029178
+    },
+    {
+      "id": "cecl2-06-04-L0",
+      "request_hash": "9bbce2e40e98a9ae27b7608d170abec3103dfbe8859474d45d950f40ea23e993",
+      "prompt_token_ceiling": 1878,
+      "max_cost_usd": 0.028332
+    },
+    {
+      "id": "cecl2-06-04-L1",
+      "request_hash": "dd8a513e45c3ab294656429625451f2c71818e9c96c36c4a1713051c8a555c54",
+      "prompt_token_ceiling": 1940,
+      "max_cost_usd": 0.028456
+    },
+    {
+      "id": "cecl2-06-04-L2",
+      "request_hash": "4d86132a6c65a8703a977337f27acf83ad4b0fe9f455ece9f2030b29f898f98a",
+      "prompt_token_ceiling": 2020,
+      "max_cost_usd": 0.028616
+    },
+    {
+      "id": "cecl2-06-04-L3",
+      "request_hash": "3aef2d387243e308c33a7e77db7902d030fb7b866cb899ba47bcf8ac6c4a13b4",
+      "prompt_token_ceiling": 2132,
+      "max_cost_usd": 0.02884
+    },
+    {
+      "id": "cecl2-06-04-L4",
+      "request_hash": "cfce5b978ff121fb1494009d69c3cfba4d7812f62a67bb358cf549ebd0bfe4c8",
+      "prompt_token_ceiling": 2236,
+      "max_cost_usd": 0.029048
+    },
+    {
+      "id": "cecl2-06-05-L0",
+      "request_hash": "484751419b030071dcfdf9f1b2097bda5aa4f1d3ba834dbc406928354c47a351",
+      "prompt_token_ceiling": 1913,
+      "max_cost_usd": 0.028402
+    },
+    {
+      "id": "cecl2-06-05-L1",
+      "request_hash": "3f88755140191a50bae69dee565b94c5569ac3f1a8ee89c67892f8b5b48dfa2a",
+      "prompt_token_ceiling": 1975,
+      "max_cost_usd": 0.028526
+    },
+    {
+      "id": "cecl2-06-05-L2",
+      "request_hash": "d162bb29b18355f8e67e4b55f591a0da9b8ab568a8d1182ad00c8245468aba34",
+      "prompt_token_ceiling": 2055,
+      "max_cost_usd": 0.028686
+    },
+    {
+      "id": "cecl2-06-05-L3",
+      "request_hash": "e603227382b750095d5846efea8466c905b94b6079e3ea11542f4df3d0357432",
+      "prompt_token_ceiling": 2167,
+      "max_cost_usd": 0.02891
+    },
+    {
+      "id": "cecl2-06-05-L4",
+      "request_hash": "8aaaf72bcf83a68451df0f3a9353a433aae0be4e2925b00128be368f169f3f95",
+      "prompt_token_ceiling": 2271,
+      "max_cost_usd": 0.029118
+    },
+    {
+      "id": "cecl2-06-06-L0",
+      "request_hash": "a9de3ea2c3aff94a35600a13cbb3fb829af2db4f7463dabe187f34dc446c38fc",
+      "prompt_token_ceiling": 1936,
+      "max_cost_usd": 0.028448
+    },
+    {
+      "id": "cecl2-06-06-L1",
+      "request_hash": "99aaeca3a797389b43f37471d9a48763f73fff2f25f93fc667fc0eaec6460859",
+      "prompt_token_ceiling": 1998,
+      "max_cost_usd": 0.028572
+    },
+    {
+      "id": "cecl2-06-06-L2",
+      "request_hash": "5283da4b98a127ca139c23bd8ec00e228c8b21fb1980687b1f36089e1ec15455",
+      "prompt_token_ceiling": 2078,
+      "max_cost_usd": 0.028732
+    },
+    {
+      "id": "cecl2-06-06-L3",
+      "request_hash": "ac5a202f9c4d42a619dec9f1d84994b739d6aa53f4c74aed260711922e9c25a4",
+      "prompt_token_ceiling": 2190,
+      "max_cost_usd": 0.028956
+    },
+    {
+      "id": "cecl2-06-06-L4",
+      "request_hash": "70f2d1720f529503f1f930570819b575a76100a34c904beea7fe64f79a309d03",
+      "prompt_token_ceiling": 2294,
+      "max_cost_usd": 0.029164
+    },
+    {
+      "id": "cecl2-06-07-L0",
+      "request_hash": "1700b9b8fa51d13f78d5384c764c94b15da0deb3f10e04d6b34a9000e9519b47",
+      "prompt_token_ceiling": 1975,
+      "max_cost_usd": 0.028526
+    },
+    {
+      "id": "cecl2-06-07-L1",
+      "request_hash": "3f4379b906ced08331bd4775c69ba2e41ee0df37e732a20d71ebb94d851086aa",
+      "prompt_token_ceiling": 2037,
+      "max_cost_usd": 0.02865
+    },
+    {
+      "id": "cecl2-06-07-L2",
+      "request_hash": "bb2bc8f0ca538466eb12f9fc61d48a60737064bef924562e7aafadd9f9f7f7a6",
+      "prompt_token_ceiling": 2117,
+      "max_cost_usd": 0.02881
+    },
+    {
+      "id": "cecl2-06-07-L3",
+      "request_hash": "1bd9168643a3c3f22e85e796ab41d05323d0e71a106e28fd6c90b35ad7619179",
+      "prompt_token_ceiling": 2229,
+      "max_cost_usd": 0.029034
+    },
+    {
+      "id": "cecl2-06-07-L4",
+      "request_hash": "c247818896ffdf36258452885e1cb78904d5c36f2e3127589f22ac03411355b2",
+      "prompt_token_ceiling": 2333,
+      "max_cost_usd": 0.029242
+    },
+    {
+      "id": "cecl2-07-04-L0",
+      "request_hash": "43eee416d181814f1910fc69694bbb7579c89c574924be55f9b8401023901eaf",
+      "prompt_token_ceiling": 1879,
+      "max_cost_usd": 0.028334
+    },
+    {
+      "id": "cecl2-07-04-L1",
+      "request_hash": "61faa2e690e90b9c4ef290b6ae8d4a96e913337f5396beab968cc71b7c360f32",
+      "prompt_token_ceiling": 1941,
+      "max_cost_usd": 0.028458
+    },
+    {
+      "id": "cecl2-07-04-L2",
+      "request_hash": "c9d4bd0f282cba8ffce014bc021d0adc385f0cb33d20ad0bb836ae5d77786bb5",
+      "prompt_token_ceiling": 2021,
+      "max_cost_usd": 0.028618
+    },
+    {
+      "id": "cecl2-07-04-L3",
+      "request_hash": "086aa314af64f2ee038000c6356611a33687fcae13624f6cfd9b1c77352a5276",
+      "prompt_token_ceiling": 2133,
+      "max_cost_usd": 0.028842
+    },
+    {
+      "id": "cecl2-07-04-L4",
+      "request_hash": "5c3d105c900140cd358af555272a72493f945e98b6fe383c760b557690e99faa",
+      "prompt_token_ceiling": 2237,
+      "max_cost_usd": 0.02905
+    },
+    {
+      "id": "cecl2-07-05-L0",
+      "request_hash": "018a02b967f7de922fe28b8ebcce5e6dd4da02acd5e0f54ca6d413f66d0c5c69",
+      "prompt_token_ceiling": 1986,
+      "max_cost_usd": 0.028548
+    },
+    {
+      "id": "cecl2-07-05-L1",
+      "request_hash": "b92c9980cf884274b38e2495141e47889d2f12b6160866930f5cb6925544223d",
+      "prompt_token_ceiling": 2048,
+      "max_cost_usd": 0.028672
+    },
+    {
+      "id": "cecl2-07-05-L2",
+      "request_hash": "bff32858ceb5476849f046d42b83628a4f2278552426e3f37bfd608b4f5400cd",
+      "prompt_token_ceiling": 2128,
+      "max_cost_usd": 0.028832
+    },
+    {
+      "id": "cecl2-07-05-L3",
+      "request_hash": "5dd341b018105c6b38d4d10d9a41535fa25c9a09d519622fc26c1dcb84067c98",
+      "prompt_token_ceiling": 2240,
+      "max_cost_usd": 0.029056
+    },
+    {
+      "id": "cecl2-07-05-L4",
+      "request_hash": "27e1c2e728be20160afbe857893976c49f35262a069c75c6ce0dba9af2c72684",
+      "prompt_token_ceiling": 2344,
+      "max_cost_usd": 0.029264
+    },
+    {
+      "id": "cecl2-07-06-L0",
+      "request_hash": "4bb5cd57d0c0d1aff2c58d45f52bab005d51a001bb5831cfa0d2e5fd8275dde1",
+      "prompt_token_ceiling": 1986,
+      "max_cost_usd": 0.028548
+    },
+    {
+      "id": "cecl2-07-06-L1",
+      "request_hash": "a8fe0c850af76a8c1765e7e6685ca7eae1bc7d6f9d95c0629ad697347ef547c4",
+      "prompt_token_ceiling": 2048,
+      "max_cost_usd": 0.028672
+    },
+    {
+      "id": "cecl2-07-06-L2",
+      "request_hash": "3e162418e31236e1b9f95c7e9ef26122138f0a30cbb9fa3f8432c94ca1dc05e1",
+      "prompt_token_ceiling": 2128,
+      "max_cost_usd": 0.028832
+    },
+    {
+      "id": "cecl2-07-06-L3",
+      "request_hash": "eb8a252aeb2b0100f653169a237932670beba43d979f1cbd2e4054b0a0f361a0",
+      "prompt_token_ceiling": 2240,
+      "max_cost_usd": 0.029056
+    },
+    {
+      "id": "cecl2-07-06-L4",
+      "request_hash": "b650245062e2421fe1dc0ecfcd147dfb9be4ef01a1918774eb6c13b3958b7b7c",
+      "prompt_token_ceiling": 2344,
+      "max_cost_usd": 0.029264
+    },
+    {
+      "id": "cecl2-07-07-L0",
+      "request_hash": "629ba10777345512cc4690c22211482108001fdc8ada2abdbad641eb2a907fa7",
+      "prompt_token_ceiling": 2046,
+      "max_cost_usd": 0.028668
+    },
+    {
+      "id": "cecl2-07-07-L1",
+      "request_hash": "718d3418e847a633cd476b57ff3f3772fed2af071be8d171e738abf3e32c45a8",
+      "prompt_token_ceiling": 2108,
+      "max_cost_usd": 0.028792
+    },
+    {
+      "id": "cecl2-07-07-L2",
+      "request_hash": "2d9f1f22e9edff9fb47cd10b36f6cc155acb744fade4b9c8af635b1e47591b14",
+      "prompt_token_ceiling": 2188,
+      "max_cost_usd": 0.028952
+    },
+    {
+      "id": "cecl2-07-07-L3",
+      "request_hash": "b9a1e71e0efa879f3003c99b75c9403cf4451795879a392a586b06dd62ae4075",
+      "prompt_token_ceiling": 2300,
+      "max_cost_usd": 0.029176
+    },
+    {
+      "id": "cecl2-07-07-L4",
+      "request_hash": "c0224afbb9ec741b173c97f3b03fe21e7846e50ae3f0ae2fbd106110d551c69d",
+      "prompt_token_ceiling": 2404,
+      "max_cost_usd": 0.029384
+    },
+    {
+      "id": "cecl2-08-04-L0",
+      "request_hash": "b969c00e8e9e1104a8dd28872cd3536ef76730c3063d82ff8bb6bfd7f6a73e73",
+      "prompt_token_ceiling": 1931,
+      "max_cost_usd": 0.028438
+    },
+    {
+      "id": "cecl2-08-04-L1",
+      "request_hash": "ebf27933ee89c54c49680e207158f33a285c36e7a6de2caee75e67786f7bd01f",
+      "prompt_token_ceiling": 1993,
+      "max_cost_usd": 0.028562
+    },
+    {
+      "id": "cecl2-08-04-L2",
+      "request_hash": "9f32498529580bc16247ae3e7e7f67f671bc23a85f89b20b5a6c20e9f4e76935",
+      "prompt_token_ceiling": 2073,
+      "max_cost_usd": 0.028722
+    },
+    {
+      "id": "cecl2-08-04-L3",
+      "request_hash": "53ed654ef8aeb9c6f4305f5c498c2f941d91b38eb73061616738d0b90e26cefa",
+      "prompt_token_ceiling": 2185,
+      "max_cost_usd": 0.028946
+    },
+    {
+      "id": "cecl2-08-04-L4",
+      "request_hash": "fe51c1045cd3d7bcf4910ad905b300aaa116c44373fc5a7216de46028c21bf40",
+      "prompt_token_ceiling": 2307,
+      "max_cost_usd": 0.02919
+    },
+    {
+      "id": "cecl2-08-05-L0",
+      "request_hash": "e3cb91077dbb88e98a722cbe3fd4dff4b0eef1ded4ab693198ea53c6b32b8255",
+      "prompt_token_ceiling": 1979,
+      "max_cost_usd": 0.028534
+    },
+    {
+      "id": "cecl2-08-05-L1",
+      "request_hash": "23bbe185eb9956f569eb2c19537b0e2a18534a69427757c547db3cc353196655",
+      "prompt_token_ceiling": 2041,
+      "max_cost_usd": 0.028658
+    },
+    {
+      "id": "cecl2-08-05-L2",
+      "request_hash": "e92660aba341172e42240b86ba6c189eac6ac6ddc345df3f63b9465f5fd77438",
+      "prompt_token_ceiling": 2121,
+      "max_cost_usd": 0.028818
+    },
+    {
+      "id": "cecl2-08-05-L3",
+      "request_hash": "0e9792d2b1ddaeb21958322506234ac9119c63ce0f2a6cb42a0d03cd24c64c72",
+      "prompt_token_ceiling": 2233,
+      "max_cost_usd": 0.029042
+    },
+    {
+      "id": "cecl2-08-05-L4",
+      "request_hash": "5159d79ecce09a501ae3a4c13b913142ebb71d18dc585acd3bcc8b4ae7a6e0cf",
+      "prompt_token_ceiling": 2355,
+      "max_cost_usd": 0.029286
+    },
+    {
+      "id": "cecl2-08-06-L0",
+      "request_hash": "b23b0fb28b3f4c023864857c55df345977bf913fe90029a7d21dd0ee59da3c5c",
+      "prompt_token_ceiling": 2094,
+      "max_cost_usd": 0.028764
+    },
+    {
+      "id": "cecl2-08-06-L1",
+      "request_hash": "a9e8caa254c0dd6a0dd99fc06f848b7f0a9282bfacd4138aa4de2895b06c475c",
+      "prompt_token_ceiling": 2156,
+      "max_cost_usd": 0.028888
+    },
+    {
+      "id": "cecl2-08-06-L2",
+      "request_hash": "be7c4e833ca6e0b6aad5e8d15733008e55be70c74fb8f1dc7619654af1301524",
+      "prompt_token_ceiling": 2236,
+      "max_cost_usd": 0.029048
+    },
+    {
+      "id": "cecl2-08-06-L3",
+      "request_hash": "275f784d224e19ec75462ba34e3fd46a84fd1acd15bb80ddddcdef3751926c39",
+      "prompt_token_ceiling": 2348,
+      "max_cost_usd": 0.029272
+    },
+    {
+      "id": "cecl2-08-06-L4",
+      "request_hash": "31e2a766657225e358f1ca3c25b9d8d9ceb511edda6e6273daa4f5008975253b",
+      "prompt_token_ceiling": 2470,
+      "max_cost_usd": 0.029516
+    },
+    {
+      "id": "cecl2-08-07-L0",
+      "request_hash": "de2edb459d5a7c90db114420551d3bfc7cbd38e4a2e4a2bdcb562503a42faf89",
+      "prompt_token_ceiling": 2171,
+      "max_cost_usd": 0.028918
+    },
+    {
+      "id": "cecl2-08-07-L1",
+      "request_hash": "6eaf390f2a59d1cf6be9668e42c6a486f8525655eda31e7ac119e9e52869e848",
+      "prompt_token_ceiling": 2233,
+      "max_cost_usd": 0.029042
+    },
+    {
+      "id": "cecl2-08-07-L2",
+      "request_hash": "2a15464fc80f0dd5b3fc8d1e36c6a4fc8638810bbe7e3a311bba96a674384b20",
+      "prompt_token_ceiling": 2313,
+      "max_cost_usd": 0.029202
+    },
+    {
+      "id": "cecl2-08-07-L3",
+      "request_hash": "457767a67a2b3616785f18fd645e8cce751d6cc30949cf1f872c3431123463e4",
+      "prompt_token_ceiling": 2425,
+      "max_cost_usd": 0.029426
+    },
+    {
+      "id": "cecl2-08-07-L4",
+      "request_hash": "422cf2e80d11aecf66bc83dc8caba23aa705b8da0c7910dbd66a3937eeabed64",
+      "prompt_token_ceiling": 2547,
+      "max_cost_usd": 0.02967
+    },
+    {
+      "id": "cecl2-09-04-L0",
+      "request_hash": "317f4c02589ef5416448f44355e78a23043a72a4a3a6e4e13db79d4997e43049",
+      "prompt_token_ceiling": 1853,
+      "max_cost_usd": 0.028282
+    },
+    {
+      "id": "cecl2-09-04-L1",
+      "request_hash": "85eccc78d4e85d2ff2c5a694f757843a37115ae2f1fdc9278b2ff00b5f3e0d61",
+      "prompt_token_ceiling": 1915,
+      "max_cost_usd": 0.028406
+    },
+    {
+      "id": "cecl2-09-04-L2",
+      "request_hash": "ab569f3ceffc8ecf2068f23ce543a7ad17c72789564000491d39b20c7a6343c2",
+      "prompt_token_ceiling": 1995,
+      "max_cost_usd": 0.028566
+    },
+    {
+      "id": "cecl2-09-04-L3",
+      "request_hash": "af0a9a90208f5a20d550b46c9058717d76c5473659b265bdca8401e8fee71154",
+      "prompt_token_ceiling": 2107,
+      "max_cost_usd": 0.02879
+    },
+    {
+      "id": "cecl2-09-04-L4",
+      "request_hash": "72cf57329b87dd45e93711278d3462ed829267e73380b15da39b9954f43374b5",
+      "prompt_token_ceiling": 2243,
+      "max_cost_usd": 0.029062
+    },
+    {
+      "id": "cecl2-09-05-L0",
+      "request_hash": "3e937898b34db4bb5e3bfcb2b4c9e32e611090bacac883c92d88aab4b48d525b",
+      "prompt_token_ceiling": 1937,
+      "max_cost_usd": 0.02845
+    },
+    {
+      "id": "cecl2-09-05-L1",
+      "request_hash": "2f8036cd45498a9679a647da95f39bf0fa9534993cd46ac947682c46c1d090fa",
+      "prompt_token_ceiling": 1999,
+      "max_cost_usd": 0.028574
+    },
+    {
+      "id": "cecl2-09-05-L2",
+      "request_hash": "3848227317d7bf6f0fc05bb0e4a36450b70e2e1cbc200b9e2719faf98d6c0468",
+      "prompt_token_ceiling": 2079,
+      "max_cost_usd": 0.028734
+    },
+    {
+      "id": "cecl2-09-05-L3",
+      "request_hash": "e763dff3437eebb9c071a512c2907d80973868651173507fd0a61b8763189d93",
+      "prompt_token_ceiling": 2191,
+      "max_cost_usd": 0.028958
+    },
+    {
+      "id": "cecl2-09-05-L4",
+      "request_hash": "68977b908d6d11e628c9bc2478e94faa1ab3889e62f3b9ad78491dcc42ce9005",
+      "prompt_token_ceiling": 2327,
+      "max_cost_usd": 0.02923
+    },
+    {
+      "id": "cecl2-09-06-L0",
+      "request_hash": "0981b4f15ef8a1aa9d4a0aeb60c418628a55debf64497e224f2b8017ee0f0a85",
+      "prompt_token_ceiling": 1937,
+      "max_cost_usd": 0.02845
+    },
+    {
+      "id": "cecl2-09-06-L1",
+      "request_hash": "a847efccaa09dda95f00b522d1cd231b4d1afa8852b1ce2cc7b0ba051943f51a",
+      "prompt_token_ceiling": 1999,
+      "max_cost_usd": 0.028574
+    },
+    {
+      "id": "cecl2-09-06-L2",
+      "request_hash": "b9031f5339c1227a1aabc09b10e9d86db8053c5b2516bf5500f91c76c6ff6f31",
+      "prompt_token_ceiling": 2079,
+      "max_cost_usd": 0.028734
+    },
+    {
+      "id": "cecl2-09-06-L3",
+      "request_hash": "43b8fbf8c1de942de821c3a46c76ae8e7d936616978edb1e657ec8b360093b1f",
+      "prompt_token_ceiling": 2191,
+      "max_cost_usd": 0.028958
+    },
+    {
+      "id": "cecl2-09-06-L4",
+      "request_hash": "200e40e51182df802ff5bf304b5fec98599817c09ce0c5a2838c7871f8054784",
+      "prompt_token_ceiling": 2327,
+      "max_cost_usd": 0.02923
+    },
+    {
+      "id": "cecl2-09-07-L0",
+      "request_hash": "1b64913008c01be4d1a9def14e2dbbea91f50e4fa6e68804bb2e406efd287129",
+      "prompt_token_ceiling": 1937,
+      "max_cost_usd": 0.02845
+    },
+    {
+      "id": "cecl2-09-07-L1",
+      "request_hash": "b0c2be84c397c76c12bc4fcbc8ae76267b3b98ddd898488fca1e46e462abf128",
+      "prompt_token_ceiling": 1999,
+      "max_cost_usd": 0.028574
+    },
+    {
+      "id": "cecl2-09-07-L2",
+      "request_hash": "c2ea8adb9ecfb65aee724154f34ef3574e7fb4fb15e8cd3134f508b528bd6571",
+      "prompt_token_ceiling": 2079,
+      "max_cost_usd": 0.028734
+    },
+    {
+      "id": "cecl2-09-07-L3",
+      "request_hash": "01152764ce9e8cc2083c971d7d68a7c558664afc9f3b49fbf36c153c3aca0f33",
+      "prompt_token_ceiling": 2191,
+      "max_cost_usd": 0.028958
+    },
+    {
+      "id": "cecl2-09-07-L4",
+      "request_hash": "0417fd15b95615a4ff9c3f49767d243f0a3fe13179210ca55ea0854deca9e058",
+      "prompt_token_ceiling": 2327,
+      "max_cost_usd": 0.02923
+    },
+    {
+      "id": "cecl2-10-04-L0",
+      "request_hash": "dcfbe3b4bad477814f12dae5b51c48f5ed23178906cc69fbcf1475bb0aad26d2",
+      "prompt_token_ceiling": 1825,
+      "max_cost_usd": 0.028226
+    },
+    {
+      "id": "cecl2-10-04-L1",
+      "request_hash": "5069b0f05e4d308b0d21ac6051365a29fd39c500e1316efd1bbc9ad3a0795696",
+      "prompt_token_ceiling": 1887,
+      "max_cost_usd": 0.02835
+    },
+    {
+      "id": "cecl2-10-04-L2",
+      "request_hash": "05f76d0f8e080cdb01f44f81b4cb6f169ee13b064b83a854fc2dcd9710613d36",
+      "prompt_token_ceiling": 1967,
+      "max_cost_usd": 0.02851
+    },
+    {
+      "id": "cecl2-10-04-L3",
+      "request_hash": "b116177d1474a585dc7349621cfe4b7f41e1bd57c51f1cc5ed8c3cd48bcebc66",
+      "prompt_token_ceiling": 2079,
+      "max_cost_usd": 0.028734
+    },
+    {
+      "id": "cecl2-10-04-L4",
+      "request_hash": "7f8eaffae58b30caab3a22f75788d1f4ae3baeed3a8ee693798d3faddc05d640",
+      "prompt_token_ceiling": 2201,
+      "max_cost_usd": 0.028978
+    },
+    {
+      "id": "cecl2-10-05-L0",
+      "request_hash": "2f0d154c19e15d8aad0c1b02509def000fb2ef111ef765acadb9ed31356ed9cd",
+      "prompt_token_ceiling": 1881,
+      "max_cost_usd": 0.028338
+    },
+    {
+      "id": "cecl2-10-05-L1",
+      "request_hash": "b05a657472ff23ba9b4cdc873c8aef0ef2d76be15c39dcd9c7ea86c2611f5ed5",
+      "prompt_token_ceiling": 1943,
+      "max_cost_usd": 0.028462
+    },
+    {
+      "id": "cecl2-10-05-L2",
+      "request_hash": "b6ba92fe37d140cf5b7b3052563051b26027e807e54668b97bf35d711daa2d7f",
+      "prompt_token_ceiling": 2023,
+      "max_cost_usd": 0.028622
+    },
+    {
+      "id": "cecl2-10-05-L3",
+      "request_hash": "78a69e2720b1eead194fa2ff2191ee4801ca1aaf23f3474c0a7485f8b4fbcabc",
+      "prompt_token_ceiling": 2135,
+      "max_cost_usd": 0.028846
+    },
+    {
+      "id": "cecl2-10-05-L4",
+      "request_hash": "7847575d0dffe54e5d5293ac0e31370d84c1cfa4eeed82ba749516751751cd8a",
+      "prompt_token_ceiling": 2257,
+      "max_cost_usd": 0.02909
+    },
+    {
+      "id": "cecl2-10-06-L0",
+      "request_hash": "417a4ddaf8a56136a6a7177c5f71eeb543e4101385b484ca7626bb5f344429ba",
+      "prompt_token_ceiling": 2262,
+      "max_cost_usd": 0.0291
+    },
+    {
+      "id": "cecl2-10-06-L1",
+      "request_hash": "b4e5dd66003c72e5422b7ac1f8bfc72b1bbd36e8707145dffc80427af45e5b65",
+      "prompt_token_ceiling": 2324,
+      "max_cost_usd": 0.029224
+    },
+    {
+      "id": "cecl2-10-06-L2",
+      "request_hash": "3b2300996839c7be82cf11580d79f2989c6432e394130f5679aa62607d0cf038",
+      "prompt_token_ceiling": 2404,
+      "max_cost_usd": 0.029384
+    },
+    {
+      "id": "cecl2-10-06-L3",
+      "request_hash": "73fe0decc507b64f7f7f56f48d491afafcac103b88592fb5f8411f59ac7148de",
+      "prompt_token_ceiling": 2516,
+      "max_cost_usd": 0.029608
+    },
+    {
+      "id": "cecl2-10-06-L4",
+      "request_hash": "dcede1f38a6638335b2106dcf0ab9048d5189d5c5eb286dfd3ff7d2e5a843341",
+      "prompt_token_ceiling": 2638,
+      "max_cost_usd": 0.029852
+    },
+    {
+      "id": "cecl2-10-07-L0",
+      "request_hash": "b5c966a938c7d39a7bfbeb2951440819298c4de871a396f829d9fcd8b8b67fd5",
+      "prompt_token_ceiling": 2262,
+      "max_cost_usd": 0.0291
+    },
+    {
+      "id": "cecl2-10-07-L1",
+      "request_hash": "ae9b4ab350db0771728517be0226acb38e3d8928a0612e775ee9d802601d897c",
+      "prompt_token_ceiling": 2324,
+      "max_cost_usd": 0.029224
+    },
+    {
+      "id": "cecl2-10-07-L2",
+      "request_hash": "99cae9dded38e867090e8e4c4986a04e05a8aa7064f656403d817f7ca1db672b",
+      "prompt_token_ceiling": 2404,
+      "max_cost_usd": 0.029384
+    },
+    {
+      "id": "cecl2-10-07-L3",
+      "request_hash": "572527764b986adacf6632654434087e677d08786979e3716b6b9a4f68898b4e",
+      "prompt_token_ceiling": 2516,
+      "max_cost_usd": 0.029608
+    },
+    {
+      "id": "cecl2-10-07-L4",
+      "request_hash": "4ef36116bd78be742387d5729a5c4c9ac1a605d3eb54fb573a7875b37084b2e6",
+      "prompt_token_ceiling": 2638,
+      "max_cost_usd": 0.029852
+    },
+    {
+      "id": "cecl2-11-04-L0",
+      "request_hash": "210fe89ebcdf3ef63a9b124b4f07f7f2dfd0586b006412aab6fc281192172b55",
+      "prompt_token_ceiling": 1827,
+      "max_cost_usd": 0.02823
+    },
+    {
+      "id": "cecl2-11-04-L1",
+      "request_hash": "b2c2e363e3cfa5d330d985386ec105a2be17398689b832f90e04b6866b43f6a0",
+      "prompt_token_ceiling": 1889,
+      "max_cost_usd": 0.028354
+    },
+    {
+      "id": "cecl2-11-04-L2",
+      "request_hash": "588f5b98fa65b4f1401dddf0d845a9bdfef60613070c59de3274e0db78531f48",
+      "prompt_token_ceiling": 1969,
+      "max_cost_usd": 0.028514
+    },
+    {
+      "id": "cecl2-11-04-L3",
+      "request_hash": "cdc6bfd534372e3242442ba1c2b984f5767b95eb9fa6fee744e4d3c86af4c631",
+      "prompt_token_ceiling": 2081,
+      "max_cost_usd": 0.028738
+    },
+    {
+      "id": "cecl2-11-04-L4",
+      "request_hash": "67953ae2d044eb089ce9439640fbf79f7af606bdbd775970e53c284a3e7e7d5b",
+      "prompt_token_ceiling": 2203,
+      "max_cost_usd": 0.028982
+    },
+    {
+      "id": "cecl2-11-05-L0",
+      "request_hash": "00be3f214aca6dde3d7b6cdf9fb7a65ccf3287818aa10679542b255c44763cdc",
+      "prompt_token_ceiling": 1883,
+      "max_cost_usd": 0.028342
+    },
+    {
+      "id": "cecl2-11-05-L1",
+      "request_hash": "fcb70949add91d730e1aa640227ec33847c58ef2ee0a1307f795f7f88db4e3ae",
+      "prompt_token_ceiling": 1945,
+      "max_cost_usd": 0.028466
+    },
+    {
+      "id": "cecl2-11-05-L2",
+      "request_hash": "a6b95c09a3b9c123de64061ca17f0c870fe34e7ae286da7456624f525fdb8e38",
+      "prompt_token_ceiling": 2025,
+      "max_cost_usd": 0.028626
+    },
+    {
+      "id": "cecl2-11-05-L3",
+      "request_hash": "6cec9e82915b9ca65f2f8dddd98f4bd50909f7a72dd2454e74cec7827c6d669b",
+      "prompt_token_ceiling": 2137,
+      "max_cost_usd": 0.02885
+    },
+    {
+      "id": "cecl2-11-05-L4",
+      "request_hash": "e86463008fdb39256085d3c909423dccb0fbbeb17a0d1a133ee4351927ea5be0",
+      "prompt_token_ceiling": 2259,
+      "max_cost_usd": 0.029094
+    },
+    {
+      "id": "cecl2-11-06-L0",
+      "request_hash": "1ce81da1c86aa223ac81457cca24155584e459bf51a4cb31e0344e653cac9180",
+      "prompt_token_ceiling": 1884,
+      "max_cost_usd": 0.028344
+    },
+    {
+      "id": "cecl2-11-06-L1",
+      "request_hash": "1912bbfb7229ef1a339f96d13b6d320f048070a63c6feeffc86043fc3c067b39",
+      "prompt_token_ceiling": 1946,
+      "max_cost_usd": 0.028468
+    },
+    {
+      "id": "cecl2-11-06-L2",
+      "request_hash": "f5d7f0fe42212ce9db7e71b27d75490abbcdba632b2902020a75d18dde09cd99",
+      "prompt_token_ceiling": 2026,
+      "max_cost_usd": 0.028628
+    },
+    {
+      "id": "cecl2-11-06-L3",
+      "request_hash": "53853ef17c73553b03f689e1ebd7a13ba4b788707fe8f41d64a790b2690b14e4",
+      "prompt_token_ceiling": 2138,
+      "max_cost_usd": 0.028852
+    },
+    {
+      "id": "cecl2-11-06-L4",
+      "request_hash": "2751dc64d263aff9617091ae23e334820aa70535825233c35be27f26c74ad761",
+      "prompt_token_ceiling": 2260,
+      "max_cost_usd": 0.029096
+    },
+    {
+      "id": "cecl2-11-07-L0",
+      "request_hash": "a62a279e1784c10e43bc9520caffa7254524e62281c24c4722dfb38d838d6dfd",
+      "prompt_token_ceiling": 1884,
+      "max_cost_usd": 0.028344
+    },
+    {
+      "id": "cecl2-11-07-L1",
+      "request_hash": "237364727550bd3f037a5a51c0d2b41cfbfe5bb2315a07a2668a900f842d0869",
+      "prompt_token_ceiling": 1946,
+      "max_cost_usd": 0.028468
+    },
+    {
+      "id": "cecl2-11-07-L2",
+      "request_hash": "787eed6d558f3405da52f9b6b6bc4b08d8223964aa602b46d8de61fe02a997ac",
+      "prompt_token_ceiling": 2026,
+      "max_cost_usd": 0.028628
+    },
+    {
+      "id": "cecl2-11-07-L3",
+      "request_hash": "d1aea95afcbab6ee84a0c9f557feb1e4beba9a075e94924544ff826d1c1cd6a9",
+      "prompt_token_ceiling": 2138,
+      "max_cost_usd": 0.028852
+    },
+    {
+      "id": "cecl2-11-07-L4",
+      "request_hash": "0fd681c1dc89e437e2fc46392c60753bb38ba76af14bc2b24792e1bc59dfe657",
+      "prompt_token_ceiling": 2260,
+      "max_cost_usd": 0.029096
+    },
+    {
+      "id": "cecl2-12-04-L0",
+      "request_hash": "17b92ad21edcbb457dfafe2bdf6e78049600afe96e96c1fe2ff268883734637d",
+      "prompt_token_ceiling": 1840,
+      "max_cost_usd": 0.028256
+    },
+    {
+      "id": "cecl2-12-04-L1",
+      "request_hash": "01cac6bd1615854b2f549bd4049e773cc21fc5951d3c3bb3713bd9d221269523",
+      "prompt_token_ceiling": 1902,
+      "max_cost_usd": 0.02838
+    },
+    {
+      "id": "cecl2-12-04-L2",
+      "request_hash": "90cdf1c0df2138a14dd444d0d9bd3ffdf99a1e696a9165c3dfcf7459359b1a2a",
+      "prompt_token_ceiling": 1982,
+      "max_cost_usd": 0.02854
+    },
+    {
+      "id": "cecl2-12-04-L3",
+      "request_hash": "aeedc54842e4be0f687020817eef97efee2709cc90b5b6f33e219472bc4d5c2f",
+      "prompt_token_ceiling": 2094,
+      "max_cost_usd": 0.028764
+    },
+    {
+      "id": "cecl2-12-04-L4",
+      "request_hash": "d025e7a762848f76af2daaf0fda3d01522a1f214f00114e37b60fd2a33bab29d",
+      "prompt_token_ceiling": 2230,
+      "max_cost_usd": 0.029036
+    },
+    {
+      "id": "cecl2-12-05-L0",
+      "request_hash": "f266999dd46c19a764876ebeedc9c61c0cb4d5367ce8eb1fe45fa00d031531ff",
+      "prompt_token_ceiling": 1841,
+      "max_cost_usd": 0.028258
+    },
+    {
+      "id": "cecl2-12-05-L1",
+      "request_hash": "dc250aa77f267b7766fd5187044341b347dacacb9292b620120efb50e37cfa71",
+      "prompt_token_ceiling": 1903,
+      "max_cost_usd": 0.028382
+    },
+    {
+      "id": "cecl2-12-05-L2",
+      "request_hash": "a18d1d890d9b5e01c269f2e1a04d34cb7e5a4bc613a69affb06a383f676b5c3e",
+      "prompt_token_ceiling": 1983,
+      "max_cost_usd": 0.028542
+    },
+    {
+      "id": "cecl2-12-05-L3",
+      "request_hash": "f85b2c48f739ea935a5a0fadd6872ab05c3dcefe27353fae3c933be6569915ef",
+      "prompt_token_ceiling": 2095,
+      "max_cost_usd": 0.028766
+    },
+    {
+      "id": "cecl2-12-05-L4",
+      "request_hash": "f2cb2a552a911d6a05969d6bc74c8c44ae3bdb24f2647334cb617a3edf29cecd",
+      "prompt_token_ceiling": 2231,
+      "max_cost_usd": 0.029038
+    },
+    {
+      "id": "cecl2-12-06-L0",
+      "request_hash": "51005c7f0e293da294a2af61a4aca3aaf1bc4966be13fe2350c3e440ed8b5d6c",
+      "prompt_token_ceiling": 1840,
+      "max_cost_usd": 0.028256
+    },
+    {
+      "id": "cecl2-12-06-L1",
+      "request_hash": "78f9b5e7e7d28b2a80ba106369ddadc157dbf1cf4c0470a67bafe36cc380acde",
+      "prompt_token_ceiling": 1902,
+      "max_cost_usd": 0.02838
+    },
+    {
+      "id": "cecl2-12-06-L2",
+      "request_hash": "df732d9c6a8acc072a04f7a0eb1b3c8cbab70e6a308964a944b908488832732f",
+      "prompt_token_ceiling": 1982,
+      "max_cost_usd": 0.02854
+    },
+    {
+      "id": "cecl2-12-06-L3",
+      "request_hash": "ee40220b22cd2ccfcab8d06d198aba56c820eecee854b995b903e344f1c25bac",
+      "prompt_token_ceiling": 2094,
+      "max_cost_usd": 0.028764
+    },
+    {
+      "id": "cecl2-12-06-L4",
+      "request_hash": "3e41afa7312533bd6715ec9cef6fe1eaeaaae4b753ea416f92e56512afd2e6a2",
+      "prompt_token_ceiling": 2230,
+      "max_cost_usd": 0.029036
+    },
+    {
+      "id": "cecl2-12-07-L0",
+      "request_hash": "78f75bbd707841a711379e498b6ee51392b3d069db616ed870f33d65b0ceae19",
+      "prompt_token_ceiling": 1840,
+      "max_cost_usd": 0.028256
+    },
+    {
+      "id": "cecl2-12-07-L1",
+      "request_hash": "bbf69d43942fdea0e545f10e31373e386b60fe2df76df00904d0bee84121a6d8",
+      "prompt_token_ceiling": 1902,
+      "max_cost_usd": 0.02838
+    },
+    {
+      "id": "cecl2-12-07-L2",
+      "request_hash": "99743a912511606eea13684d2decba7ff5f840de790aceb6de36bd7f06c4e570",
+      "prompt_token_ceiling": 1982,
+      "max_cost_usd": 0.02854
+    },
+    {
+      "id": "cecl2-12-07-L3",
+      "request_hash": "5064e4dbf1d33b12eb72588319aeb897a55c529a2c5134209fa150ac93e97a29",
+      "prompt_token_ceiling": 2094,
+      "max_cost_usd": 0.028764
+    },
+    {
+      "id": "cecl2-12-07-L4",
+      "request_hash": "5f709225739e5e271a1f51be98f8feaee3353b4f2a069706502a0968c4ad006e",
+      "prompt_token_ceiling": 2230,
+      "max_cost_usd": 0.029036
+    }
+  ]
+}
