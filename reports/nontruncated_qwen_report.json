@@ -1,0 +1,82 @@
+{
+  "status": "post_review_supplemental_analysis",
+  "original_test_cases": 1200,
+  "original_test_families": 240,
+  "eligible_families": 118,
+  "eligible_cases": 590,
+  "eligible_families_by_chart_type": {
+    "area": 11,
+    "boxplot": 14,
+    "candlestick": 6,
+    "graph": 2,
+    "heatmap": 8,
+    "parallel": 14,
+    "radar": 10,
+    "sankey": 6,
+    "stacked_bar": 14,
+    "sunburst": 14,
+    "treemap": 7,
+    "waterfall": 12
+  },
+  "selection": "all five outputs in a family have no length error; selected after generation",
+  "bootstrap": "5,000 family resamples within chart type; paired levels retained",
+  "primary_aggregation": "chart-type macro mean, matching the paper",
+  "type_macro": {
+    "point_estimate": {
+      "level_ecf": [
+        0.4534703257931993,
+        0.49965964953493097,
+        0.42191242954088354,
+        0.3245028928994324,
+        0.21773235632359622
+      ],
+      "l4_minus_l0_ecf": -0.23573796946960307,
+      "within_family_slope_per_level": -0.06466326955747047
+    },
+    "ci95": {
+      "l4_minus_l0_ecf": [
+        -0.3175422249014841,
+        -0.15378511699898886
+      ],
+      "within_family_slope_per_level": [
+        -0.08516573527905873,
+        -0.043319337793025034
+      ]
+    }
+  },
+  "family_micro_diagnostic": {
+    "point_estimate": {
+      "level_ecf": [
+        0.4555344735239262,
+        0.4800265273368988,
+        0.3963900870146643,
+        0.31493538416264233,
+        0.2230471281369247
+      ],
+      "level_ecf_given_execution": [
+        0.6178513548945206,
+        0.6586410491366752,
+        0.5197114474192266,
+        0.41755477900215504,
+        0.37069804394587486
+      ],
+      "l4_minus_l0_ecf": -0.23248734538700147,
+      "l4_minus_l0_ecf_given_execution": -0.24715331094864573,
+      "within_family_slope_per_level": -0.06300658339482595
+    },
+    "ci95": {
+      "l4_minus_l0_ecf": [
+        -0.2925388819451869,
+        -0.17250245271306275
+      ],
+      "l4_minus_l0_ecf_given_execution": [
+        -0.308530398474817,
+        -0.18794731625169814
+      ],
+      "within_family_slope_per_level": [
+        -0.07748372545970832,
+        -0.04817362650841096
+      ]
+    }
+  }
+}

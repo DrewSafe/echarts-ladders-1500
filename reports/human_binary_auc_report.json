@@ -1,0 +1,38 @@
+{
+  "status": "post_review_supplemental_analysis",
+  "n": 120,
+  "human_overall_positive": 14,
+  "sampling": "resample items within chart_type x model strata; paired across metrics",
+  "bootstrap_draws": 5000,
+  "tie_handling": "half credit",
+  "auc": {
+    "ECF": {
+      "estimate": 0.7927897574123989,
+      "ci95": [
+        0.7014824797843666,
+        0.875629043853343
+      ]
+    },
+    "ExecRate": {
+      "estimate": 0.7169811320754716,
+      "ci95": [
+        0.6792452830188679,
+        0.7547169811320755
+      ]
+    },
+    "AllConstraintPass": {
+      "estimate": 0.5,
+      "ci95": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "ecf_minus_execution_auc": {
+    "estimate": 0.07580862533692723,
+    "ci95": [
+      -0.006672226855713004,
+      0.15650793650793648
+    ]
+  }
+}
