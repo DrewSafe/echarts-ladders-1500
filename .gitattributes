@@ -1,0 +1,2 @@
+# Keep release files byte-identical across Git checkouts and the ZIP archive.
+* -text
