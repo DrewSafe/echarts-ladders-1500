@@ -1,0 +1,154 @@
+{
+  "status": "post_review_supplemental_validation_only",
+  "condition": "l4_leaveout",
+  "cases": 120,
+  "families": 24,
+  "output_status": {
+    "ok": 90,
+    "error": 30
+  },
+  "groups": {
+    "full": {
+      "n": 24,
+      "removed_assessed_tokens": 0,
+      "output_status": {
+        "error": 10,
+        "ok": 14
+      },
+      "ecf": 0.1265422804070147,
+      "exec_rate": 0.375,
+      "fresh_full_ecf": 0.1265422804070147,
+      "unchanged_full_option_rescored_ecf": 0.1265422804070147,
+      "generated_minus_fresh_full": {
+        "type_macro_mean": 0.0,
+        "case_mean": 0.0,
+        "family_stratified_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "generated_minus_unchanged_option": {
+        "type_macro_mean": 0.0,
+        "case_mean": 0.0,
+        "family_stratified_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "drop_L1": {
+      "n": 24,
+      "removed_assessed_tokens": 47,
+      "output_status": {
+        "ok": 15,
+        "error": 9
+      },
+      "ecf": 0.16005328492170598,
+      "exec_rate": 0.375,
+      "fresh_full_ecf": 0.1265422804070147,
+      "unchanged_full_option_rescored_ecf": 0.127336003051106,
+      "generated_minus_fresh_full": {
+        "type_macro_mean": 0.033511004514691266,
+        "case_mean": 0.033511004514691266,
+        "family_stratified_ci95": [
+          -0.047951748673208124,
+          0.11150624514151085
+        ]
+      },
+      "generated_minus_unchanged_option": {
+        "type_macro_mean": 0.03271728187059995,
+        "case_mean": 0.03271728187059995,
+        "family_stratified_ci95": [
+          -0.04885668509810386,
+          0.11171188375993868
+        ]
+      }
+    },
+    "drop_L2": {
+      "n": 24,
+      "removed_assessed_tokens": 48,
+      "output_status": {
+        "ok": 18,
+        "error": 6
+      },
+      "ecf": 0.3142815896941246,
+      "exec_rate": 0.5416666666666666,
+      "fresh_full_ecf": 0.1265422804070147,
+      "unchanged_full_option_rescored_ecf": 0.1286012434467812,
+      "generated_minus_fresh_full": {
+        "type_macro_mean": 0.18773930928710994,
+        "case_mean": 0.18773930928710994,
+        "family_stratified_ci95": [
+          0.03936784346681372,
+          0.33487574529368325
+        ]
+      },
+      "generated_minus_unchanged_option": {
+        "type_macro_mean": 0.18568034624734345,
+        "case_mean": 0.18568034624734345,
+        "family_stratified_ci95": [
+          0.037824739990071805,
+          0.3324678813243522
+        ]
+      }
+    },
+    "drop_L3": {
+      "n": 24,
+      "removed_assessed_tokens": 178,
+      "output_status": {
+        "ok": 22,
+        "error": 2
+      },
+      "ecf": 0.38094057311033575,
+      "exec_rate": 0.6666666666666666,
+      "fresh_full_ecf": 0.1265422804070147,
+      "unchanged_full_option_rescored_ecf": 0.12004084284786039,
+      "generated_minus_fresh_full": {
+        "type_macro_mean": 0.25439829270332104,
+        "case_mean": 0.25439829270332104,
+        "family_stratified_ci95": [
+          0.15760094803445934,
+          0.3484839971605425
+        ]
+      },
+      "generated_minus_unchanged_option": {
+        "type_macro_mean": 0.26089973026247537,
+        "case_mean": 0.2608997302624753,
+        "family_stratified_ci95": [
+          0.16540425136916367,
+          0.35359907120743034
+        ]
+      }
+    },
+    "drop_L4": {
+      "n": 24,
+      "removed_assessed_tokens": 186,
+      "output_status": {
+        "ok": 21,
+        "error": 3
+      },
+      "ecf": 0.1954402165912099,
+      "exec_rate": 0.4583333333333333,
+      "fresh_full_ecf": 0.1265422804070147,
+      "unchanged_full_option_rescored_ecf": 0.13277625152625153,
+      "generated_minus_fresh_full": {
+        "type_macro_mean": 0.06889793618419518,
+        "case_mean": 0.06889793618419518,
+        "family_stratified_ci95": [
+          -0.030824679581054743,
+          0.1677595766523028
+        ]
+      },
+      "generated_minus_unchanged_option": {
+        "type_macro_mean": 0.06266396506495836,
+        "case_mean": 0.06266396506495835,
+        "family_stratified_ci95": [
+          -0.039332643763758314,
+          0.16393344721679345
+        ]
+      }
+    }
+  },
+  "method": "Remove one of four cumulative L1-L4 requirement bundles from each validation L4 query; compare regenerated output with fresh full-L4 output and the same full output rescored against the reduced contract.",
+  "source_freeze": "data\\rebuttal_l4_leaveout_v1\\freeze.json"
+}

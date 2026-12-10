@@ -1,0 +1,87 @@
+{
+  "status": "post_review_supplemental",
+  "condition": "neutral_length_matched_v2",
+  "cases": 240,
+  "families": 48,
+  "role_structure_matched": true,
+  "exact_raw_token_match_per_demo_message": true,
+  "total_original_demonstration_tokens": 182635,
+  "provider_prompt_token_check": {
+    "common_successful_cases": 203,
+    "mean_delta_neutral_minus_example": 0.0,
+    "max_absolute_delta": 0,
+    "exact_match_count": 203
+  },
+  "output_status": {
+    "ok": 204,
+    "model_error": 36
+  },
+  "error_counts": {
+    "Incomplete/refused response: length": 33,
+    "Option requires a series object/array": 3
+  },
+  "overall": {
+    "neutral": {
+      "ExecRate": 0.6333333333333333,
+      "CoreStructF1": 0.5819047619047619,
+      "DataF1": 0.3329259277253343,
+      "ComponentSat": 0.4311182185686245,
+      "ECF": 0.3512101119402576,
+      "AllConstraintPass": 0.0
+    },
+    "direct": {
+      "ExecRate": 0.6541666666666667,
+      "CoreStructF1": 0.616468253968254,
+      "DataF1": 0.40283870059361376,
+      "ComponentSat": 0.44022844790583193,
+      "ECF": 0.3873357930437062,
+      "AllConstraintPass": 0.0
+    },
+    "same_type_level_example": {
+      "ExecRate": 0.9958333333333333,
+      "CoreStructF1": 0.9958333333333333,
+      "DataF1": 0.9331944444444444,
+      "ComponentSat": 0.9835088522588523,
+      "ECF": 0.9708455433455434,
+      "AllConstraintPass": 0.7625
+    },
+    "neutral_minus_direct": {
+      "type_macro_mean": -0.036125681103448604,
+      "case_mean": -0.036125681103448604,
+      "family_stratified_ci95": [
+        -0.06283276447722902,
+        -0.008687086892634125
+      ]
+    },
+    "example_minus_neutral": {
+      "type_macro_mean": 0.6196354314052858,
+      "case_mean": 0.6196354314052858,
+      "family_stratified_ci95": [
+        0.5953445918105038,
+        0.645468750857735
+      ]
+    }
+  },
+  "by_level": {
+    "L0": {
+      "neutral_ecf": 0.4415494227994228,
+      "example_ecf": 0.9795717592592593
+    },
+    "L1": {
+      "neutral_ecf": 0.45048859212300907,
+      "example_ecf": 0.975462962962963
+    },
+    "L2": {
+      "neutral_ecf": 0.39734424925827144,
+      "example_ecf": 0.9744791666666667
+    },
+    "L3": {
+      "neutral_ecf": 0.2646902679606606,
+      "example_ecf": 0.9712829415954416
+    },
+    "L4": {
+      "neutral_ecf": 0.2019780275599241,
+      "example_ecf": 0.9534308862433862
+    }
+  }
+}

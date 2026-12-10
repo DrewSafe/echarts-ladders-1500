@@ -26,6 +26,10 @@ For an independent execution spot check, install Node.js and Apache ECharts 6.0.
 
 The post-review controls are labeled supplemental throughout the release. Their demonstrations come from the 180-case retrieval split, use tables and construction families different from the targets, and were selected without test references or evaluator contracts. The literal-copy condition measures the score of the source option without a model call. The direct Grok condition uses neither a retrieval example nor a held-out reference or evaluator contract in its request.
 
+## Supplemental author-response experiments
+
+The matched-context output-cap run, length-matched neutral-context control, single-requirement validation probe, and L4 leave-one-bundle-out validation ablation are archived in [`supplement_20261210/`](supplement_20261210/README.md). Their released plans, sanitized predictions, unaltered score files, reports, and a standalone consistency checker support the additional results cited in the author response. Run `python supplement_20261210/verify.py` from this repository root.
+
 ## Licenses
 
-Code in `src/`, `verify.py`, and `analyze.py`: MIT (`LICENSE-CODE-MIT.txt`). Data, outputs, reports, metadata, and this documentation: CC BY 4.0 (`LICENSE-DATA-CC-BY-4.0.txt`). Attribute Xuanfu Zhu and Junqiu Wei, *ECharts-Ladders-1500*, ICASSP 2027 paper 14651. License details: https://opensource.org/license/mit and https://creativecommons.org/licenses/by/4.0/legalcode.
+Code in `src/`, `verify.py`, `analyze.py`, and `supplement_20261210/verify.py`: MIT (`LICENSE-CODE-MIT.txt`). Data, outputs, reports, metadata, and documentation including the supplemental directory: CC BY 4.0 (`LICENSE-DATA-CC-BY-4.0.txt`). Attribute Xuanfu Zhu and Junqiu Wei, *ECharts-Ladders-1500*, ICASSP 2027 paper 14651. License details: https://opensource.org/license/mit and https://creativecommons.org/licenses/by/4.0/legalcode.

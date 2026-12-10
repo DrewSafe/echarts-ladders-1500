@@ -1,0 +1,218 @@
+{
+  "status": "post_review_supplemental",
+  "condition": "direct_qwen_8192",
+  "cases": 240,
+  "families": 48,
+  "source_plan": "results\\rebuttal_extra_v1\\highcap_plan.json",
+  "original_cap": 4096,
+  "supplemental_cap": 8192,
+  "output_status": {
+    "ok": 202,
+    "model_error": 38
+  },
+  "error_counts": {
+    "Incomplete/refused response: length": 32,
+    "Option requires a series object/array": 6
+  },
+  "original_length_errors_on_240": 23,
+  "highcap_length_errors_on_240": 32,
+  "original_length_errors_rescued": 7,
+  "matched_4096_length_errors_on_240": 37,
+  "matched_4096_length_errors_rescued_by_8192": 17,
+  "overall": {
+    "highcap": {
+      "ExecRate": 0.6375,
+      "CoreStructF1": 0.5854365079365079,
+      "DataF1": 0.3750279706387686,
+      "ComponentSat": 0.4182045536633467,
+      "ECF": 0.37547821571318185,
+      "AllConstraintPass": 0.0
+    },
+    "original": {
+      "ExecRate": 0.6541666666666667,
+      "CoreStructF1": 0.616468253968254,
+      "DataF1": 0.40283870059361376,
+      "ComponentSat": 0.44022844790583193,
+      "ECF": 0.3873357930437062,
+      "AllConstraintPass": 0.0
+    },
+    "matched_4096": {
+      "ExecRate": 0.5666666666666667,
+      "CoreStructF1": 0.570952380952381,
+      "DataF1": 0.3719639732323135,
+      "ComponentSat": 0.4089005682282723,
+      "ECF": 0.35627044250591605,
+      "AllConstraintPass": 0.0
+    },
+    "paired_ecf_delta": {
+      "type_macro_mean": -0.011857577330524319,
+      "case_mean": -0.011857577330524319,
+      "family_stratified_ci95": [
+        -0.03948754394516684,
+        0.016343697670089984
+      ]
+    },
+    "highcap_minus_matched_4096": {
+      "type_macro_mean": 0.019207773207265775,
+      "case_mean": 0.01920777320726578,
+      "family_stratified_ci95": [
+        -0.011430116363640464,
+        0.054555028690981444
+      ]
+    },
+    "matched_4096_minus_original": {
+      "type_macro_mean": -0.031065350537790096,
+      "case_mean": -0.031065350537790096,
+      "family_stratified_ci95": [
+        -0.05998509525752799,
+        -0.0011269607331876438
+      ]
+    }
+  },
+  "by_level": {
+    "L0": {
+      "n": 48,
+      "highcap_ecf": 0.5064493853096794,
+      "original_ecf": 0.5103655603655604,
+      "ecf_delta": {
+        "type_macro_mean": -0.003916175055880932,
+        "case_mean": -0.003916175055880932,
+        "family_stratified_ci95": [
+          -0.06294342231842232,
+          0.05978933239962653
+        ]
+      },
+      "matched_4096_ecf": 0.49287367724867726,
+      "highcap_minus_matched_4096": {
+        "type_macro_mean": 0.013575708061002183,
+        "case_mean": 0.013575708061002183,
+        "family_stratified_ci95": [
+          -0.02731481481481481,
+          0.05861733582321819
+        ]
+      },
+      "highcap_exec": 0.7291666666666666,
+      "original_exec": 0.7291666666666666,
+      "matched_4096_exec": 0.7083333333333334
+    },
+    "L1": {
+      "n": 48,
+      "highcap_ecf": 0.5540049060559896,
+      "original_ecf": 0.5667428716125826,
+      "ecf_delta": {
+        "type_macro_mean": -0.012737965556593006,
+        "case_mean": -0.012737965556593006,
+        "family_stratified_ci95": [
+          -0.048651636580558155,
+          0.024140211640211642
+        ]
+      },
+      "matched_4096_ecf": 0.48244144880174294,
+      "highcap_minus_matched_4096": {
+        "type_macro_mean": 0.07156345725424673,
+        "case_mean": 0.07156345725424673,
+        "family_stratified_ci95": [
+          0.02951388888888889,
+          0.11998166713078993
+        ]
+      },
+      "highcap_exec": 0.8125,
+      "original_exec": 0.8125,
+      "matched_4096_exec": 0.6875
+    },
+    "L2": {
+      "n": 48,
+      "highcap_ecf": 0.4201977286363909,
+      "original_ecf": 0.38554685794507493,
+      "ecf_delta": {
+        "type_macro_mean": 0.034650870691315894,
+        "case_mean": 0.034650870691315894,
+        "family_stratified_ci95": [
+          -0.016771885521885518,
+          0.09101801693959764
+        ]
+      },
+      "matched_4096_ecf": 0.42557157995509104,
+      "highcap_minus_matched_4096": {
+        "type_macro_mean": -0.005373851318700233,
+        "case_mean": -0.005373851318700233,
+        "family_stratified_ci95": [
+          -0.05173628518113408,
+          0.037981904946373775
+        ]
+      },
+      "highcap_exec": 0.7291666666666666,
+      "original_exec": 0.6458333333333334,
+      "matched_4096_exec": 0.7083333333333334
+    },
+    "L3": {
+      "n": 48,
+      "highcap_ecf": 0.2968869197382807,
+      "original_ecf": 0.3143219519307948,
+      "ecf_delta": {
+        "type_macro_mean": -0.017435032192514136,
+        "case_mean": -0.017435032192514136,
+        "family_stratified_ci95": [
+          -0.0888088505945188,
+          0.06114013719147878
+        ]
+      },
+      "matched_4096_ecf": 0.26513408135408906,
+      "highcap_minus_matched_4096": {
+        "type_macro_mean": 0.03175283838419158,
+        "case_mean": 0.03175283838419158,
+        "family_stratified_ci95": [
+          -0.04030495478105772,
+          0.10824574975439268
+        ]
+      },
+      "highcap_exec": 0.6458333333333334,
+      "original_exec": 0.7083333333333334,
+      "matched_4096_exec": 0.5208333333333334
+    },
+    "L4": {
+      "n": 48,
+      "highcap_ecf": 0.09985213882556877,
+      "original_ecf": 0.15970172336451818,
+      "ecf_delta": {
+        "type_macro_mean": -0.05984958453894942,
+        "case_mean": -0.05984958453894942,
+        "family_stratified_ci95": [
+          -0.11697316446144239,
+          -0.009486707714364724
+        ]
+      },
+      "matched_4096_ecf": 0.11533142516998014,
+      "highcap_minus_matched_4096": {
+        "type_macro_mean": -0.015479286344411381,
+        "case_mean": -0.015479286344411378,
+        "family_stratified_ci95": [
+          -0.0925552953211734,
+          0.06175518018655274
+        ]
+      },
+      "highcap_exec": 0.2708333333333333,
+      "original_exec": 0.375,
+      "matched_4096_exec": 0.20833333333333334
+    }
+  },
+  "within_family_slope": {
+    "highcap": -0.10703124792859303,
+    "original": -0.09537485936838723,
+    "paired_delta": -0.011656388560205809,
+    "paired_delta_ci95": [
+      -0.029052697526110186,
+      0.005883053415475621
+    ],
+    "matched_4096": -0.0972391871605048,
+    "highcap_minus_matched_4096": -0.009792060768088225,
+    "highcap_minus_matched_4096_ci95": [
+      -0.029648051140680438,
+      0.009603162541888033
+    ],
+    "highcap_ci95": [
+      -0.12238603973595084,
+      -0.09132292044896599
+    ]
+  }
+}

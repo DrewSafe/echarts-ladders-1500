@@ -1,0 +1,9 @@
+# Supplemental response experiments (10 December 2026)
+
+This directory documents four controls cited in the ICASSP 2027 author response for paper 14651: a matched-context 4096/8192 output-cap comparison on the frozen 240 test cases; a length-matched neutral-context comparison on those same cases; a single-requirement addition probe on 24 validation L0 families; and a leave-one-bundle-out L4 ablation on 24 validation families. See `protocol.md` and `results.md` for design, denominators, estimates, and limits.
+
+`results/` contains frozen plans, sanitized model predictions, unaltered v3 score files, and reports. Sanitized predictions retain IDs, status, generated ECharts options, request hashes, prompt-token counts where reported, and coarse error categories. Provider response IDs, response envelopes, timestamps, and machine-specific details are omitted. All errors remain in each condition's denominator. `data/` contains the validation inputs, reference options, request contracts, manifest, and freeze metadata. The 240-case source data and original direct and retrieval controls remain at the repository root.
+
+Run `python supplement_20261210/verify.py` from the repository root to check case IDs, plan hashes, ECF arithmetic, reference oracle scores, and the released report means. The source scripts for generation and scoring are in `src/`; local model weights and the ECharts runtime are separate dependencies. Scripts preserve the original workspace-relative path conventions, so a reproduction run may need the named files copied into matching paths. The verification script works directly against this repository without a model server.
+
+Code is licensed MIT and data, predictions, scores, reports, and documentation are licensed CC BY 4.0 under the repository's existing license files.
